@@ -11,3 +11,48 @@
 _Feel free to read along_
 
 <br>
+
+<br>
+
+
+
+The purpose of this Wiki is an _Online manual for the project _**UV-K5-Bootloader-custom**_
+
+On the right you will see a _table of contents_ with a logical structure and sub-chapters
+
+This _manual_ is located at [https://github.com/losehu/uv-k5-bootloader-custom/wiki](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
+
+# Support this project
+> [!TIP]
+> Read here [how to support this project](https://losehu.com/payment-codes/)
+
+***
+
+# Translations
+
+The Wiki can be translated into other languages using Google translate. Two languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
+
+* [中文翻译 / Chinese translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
+* [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
+* [POLSKIE TŁUMACZENIE / Polish translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
+* [Traduzione italiana / Italian translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=it&_x_tr_hl=it&_x_tr_pto=wapp)
+* [Traduction française / French translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp)
+
+# Disclaimer
+
+This is all a hobby. Also maintaining and updating the Wiki.
+
+This is all a hobby project. A fun and voluntary job to create great functionality with the radio.
+These are the ideas and insights from this development project and they are shared so that not only we but also you can enjoy the possibilities that arise.
+
+_** Thank you for the positive responses, ideas and participation **_
+
+Not all wishes are feasible or suitable for this project
+This also means that not everything is right the first time.
+And the sources, documentation, etc. have limitations.
+The radio also has limitations (that's why it costs so little), but with creativity you can create a lot of beautiful things.
+Sometimes things cannot be better, or it is not yet clear how things can be done differently.
+
+_**We ENJOY and SHARE this hobby**_ 
+
+Greetings _**Losehu**_ and _**Erik**_
