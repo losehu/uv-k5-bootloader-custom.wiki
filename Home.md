@@ -1,7 +1,7 @@
 [<img align="left" width="175" src="https://github.com/user-attachments/assets/b51afc6d-9f0e-4d00-975c-853c5989c91d">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
 <br>
 
-# Welcome to the UV-K5-Bootloader-custom wiki!
+# Welcome to the _UV-K5-Bootloader-custom_ wiki!
 
 [<img align="right" width="110" src="https://github.com/user-attachments/assets/6cdfddad-503e-453c-8fff-ee52b52c97ad">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
 <br>
@@ -16,7 +16,7 @@ _Feel free to read along_
 
 
 
-The purpose of this Wiki is an _Online manual for the project _**UV-K5-Bootloader-custom**_
+The purpose of this Wiki is an _Online manual_ for the project _**UV-K5-Bootloader-custom**_
 
 On the right you will see a _table of contents_ with a logical structure and sub-chapters
 
