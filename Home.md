@@ -24,7 +24,11 @@ This _manual_ is located at [https://github.com/losehu/uv-k5-bootloader-custom/w
 
 # Support this project
 > [!TIP]
-> Read here [how to support this project](https://losehu.com/payment-codes/)
+> If this project has been helpful to you, consider sponsoring to support further development work. 
+>
+> Read here [how to support this project](https://losehu.com/payment-codes/).
+>
+> Here is the [list of sponsors](https://losehu.github.io/payment-codes/#%E6%94%B6%E6%AC%BE%E7%A0%81). Thank you very much for your support!
 
 ***
 
