@@ -1,4 +1,4 @@
-Let me explain the principle of this bootloader in detail:
+## The principle of this bootloader in detail
  
 ### Bootloader A
 1. **Bootloader A (4KB)**
@@ -23,7 +23,3 @@ Let me explain the principle of this bootloader in detail:
 1. We have developed a web page called K5WEB, which supports both Chinese and English. The URL is: https://k5.vicicode.com/#/tool/bl.
 2. We divided the EEPROM into several 40B blocks, and users can decide which blocks to store each firmware in.
 3. Our multi-firmware only supports a 512KB EEPROM because we placed Bootloader B and other firmware in the 256-512KB region.
-
-I hope this information helps you. If you have any better suggestions, I would greatly appreciate your advice.
-
-Best regards, losehu
