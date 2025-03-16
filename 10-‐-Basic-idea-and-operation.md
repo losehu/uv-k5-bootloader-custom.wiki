@@ -17,28 +17,28 @@
 *  The bootloader file `L_BLXXX.bin` generated after running `make` in the main directory is stored in EEPROM and loaded into RAM by the base bootloader.
 *  `L_BLXXX.bin` performs functions such as serial port firmware flashing and firmware switching.
 
-## The principle of this bootloader in detail
+# The principle of this bootloader in detail
  
-### Bootloader A
+## Bootloader A
 1. **Bootloader A (4KB)**
    * Programmed using STLINK to replace the original bootloader.
    * Main functions:
      * **Press MENU while powering on**: Load Bootloader B from EEPROM into RAM and execute Bootloader B in RAM.
      * **Press PTT while powering on**: Enable firmware upgrade via the serial port.
 
-### Bootloader B
+## Bootloader B
 2. **Bootloader B (about 12KB)**
    * Stored in EEPROM.
    * Main functions:  
      * Select the firmware to load via the UI.
      * Read the selected firmware from EEPROM and write it to flash memory for the next boot.
 
-### Configuration File Management for Each Firmware _(not implemented yet)_
+## Configuration File Management for Each Firmware _(not implemented yet)_
 1. **Backing up individual configuration files to EEPROM for each firmware** is a good idea. _**But not yet implemented**_
 2. However, the backup process takes a long time, meaning that switching firmware would take a long time, which does not align with my design concept. Currently, switching only takes 7 seconds.
 3. The size of each firmware’s configuration file is uncertain and difficult to manage. If possible, I would only consider backing up the first 8KB of content.
 
-### EEPROM Distribution for Firmware
+## EEPROM Distribution for Firmware
 1. We have developed a web page called K5WEB, which supports both Chinese and English. The URL is: https://k5.vicicode.com/#/tool/bl.
 2. We divided the EEPROM into several 40B blocks, and users can decide which blocks to store each firmware in.
 3. Our multi-firmware only supports a 512KB EEPROM because we placed Bootloader B and other firmware in the 256-512KB region.
