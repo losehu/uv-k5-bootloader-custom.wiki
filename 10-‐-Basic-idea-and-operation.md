@@ -14,7 +14,7 @@
      * Select the firmware to load via the UI.
      * Read the selected firmware from EEPROM and write it to flash memory for the next boot.
 
-### Configuration File Management for Each Firmware
+### Configuration File Management for Each Firmware _(not implemented yet)_
 1. **Backing up individual configuration files to EEPROM for each firmware** is a good idea. _**But not yet implemented**_
 2. However, the backup process takes a long time, meaning that switching firmware would take a long time, which does not align with my design concept. Currently, switching only takes 7 seconds.
 3. The size of each firmware’s configuration file is uncertain and difficult to manage. If possible, I would only consider backing up the first 8KB of content.
