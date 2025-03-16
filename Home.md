@@ -23,11 +23,11 @@ On the right you will see a _table of contents_ with a logical structure and sub
 This _manual_ is located at [https://github.com/losehu/uv-k5-bootloader-custom/wiki](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
 
 # Support this project
+If this project has been helpful to you, consider sponsoring to support further development work. 
+
 > [!TIP]
-> If this project has been helpful to you, consider sponsoring to support further development work. 
->
 > Read here [how to support this project](https://losehu.com/payment-codes/).
->
+
 > Here is the [list of sponsors](https://losehu.github.io/payment-codes/#%E6%94%B6%E6%AC%BE%E7%A0%81). Thank you very much for your support!
 
 ***
