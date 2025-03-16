@@ -1,1 +1,1 @@
-=> [Return to Home page](https://github.com/losehu/uv-k5-bootloader-custom/wik)
+=> [Return to Home page](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
