@@ -2,7 +2,7 @@
 <br>
 # Basic idea
 
-Replace the BL24C64 with an even bigger EEPROM (2MB) and store multiple firmwares, and write a bootloader allowing you to flash them from EEPROM to chip flash on the fly.
+Replace the BL24C64 with an even bigger EEPROM and store multiple firmwares, and write a bootloader allowing you to flash them from EEPROM to chip flash on the fly.
 
 # NEW Bootloader for Quansheng UVK5 _Firmware Switching_
 
