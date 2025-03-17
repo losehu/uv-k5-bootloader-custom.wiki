@@ -19,10 +19,12 @@ It is already described in a document, but the steps will be described and expla
 ## Make Calibration and configuration backup.
 ## Stack 2 x M24M02RD EEPROMs.
 
-The M24M02 is a 2-Mbit I2C-compatible EEPROM (electrically erasable programmable memory) organized as 256 K × 8 bits.
+The M24M02 is a **2-Mbit** I2C serial access EEPROM (electrically erasable programmable memory) organized as 256 K × 8 bits.
 
 > [!IMPORTANT]
 >Beware of orientation on the PCB (the other way around).
+
+We use 2 eeproms soldered in parallel, except pin 3. 
 
 Pin 3 is the Chip enable (E2)
 This input signal is used to set the value that is to be looked for on the least significant bit b3 of the _**7-bit device select code**_. 
