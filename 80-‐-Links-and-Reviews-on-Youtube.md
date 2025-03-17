@@ -12,3 +12,6 @@
 
 [<img width="270" src="https://github.com/user-attachments/assets/d61fdb82-d450-45da-80a5-713236668630" hspace="30" >](https://www.youtube.com/watch?v=96sSEwtyU3A)
 
+> [!TIP]
+>The video has subtitles, which you can set in your own language.
+
