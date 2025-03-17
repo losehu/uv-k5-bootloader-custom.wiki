@@ -52,10 +52,22 @@ Requires ST-Link（or J-Link）to flash new bootloader into UVK5’s FLASH (DP32
 
 Due to language requirements (Chinese input method), approximately 150KB is needed, so this bootloader is only suitable for UVK5 with 4Mib (512KB) EEPROM.
 
+### Solder some wires to the PCB to realise connectivity to the ST-Link
+
+<img width="300" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="50" >
+
+### Replace the official bootloader
+
+* Download and install the ST-Link driver
+* Connect with the ST-Link and turn on the radio in _flashing mode_
+
+* Download the latest bootlader.
+* Run losehu_bootloader.bat (found in bl-toolkit folder)
+
+### De-solder the wires
+
 ## Now load firmwares to the loader and write to the device.
 Due to flash size limitations, individual firmware size should not exceed 60KB.
-
-
 
 
 ...
