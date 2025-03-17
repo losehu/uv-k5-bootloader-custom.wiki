@@ -1,5 +1,6 @@
 # Links
 
+* Release of bootloader is [here](https://github.com/losehu/uv-k5-bootloader-custom/releases) on Github
 
 # Watch the demo videos on Youtube
 
