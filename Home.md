@@ -7,7 +7,7 @@
 
 <br>
 
-[<img align="right" width="110" src="https://github.com/user-attachments/assets/6cdfddad-503e-453c-8fff-ee52b52c97ad">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
+[<img align="right" width="90" src="https://github.com/user-attachments/assets/6cdfddad-503e-453c-8fff-ee52b52c97ad">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
 <br>
 
 **The wiki is continuously updated as the project continues to develop.** 
@@ -21,9 +21,9 @@ Bootloader costs an investment of less than 10 euros (2 eeproms and ST-linkV2 in
 
 The purpose of this Wiki is an _Online manual_ for the project _**UV-K5-Bootloader-custom**_
 
-<img width="400" src="https://github.com/user-attachments/assets/66604a86-f4fb-48e8-ad14-14f39334fb94" hspace="50" >
-
 On the right you will see a _table of contents_ with a logical structure and sub-chapters
+
+<img width="400" src="https://github.com/user-attachments/assets/66604a86-f4fb-48e8-ad14-14f39334fb94" hspace="50" >
 
 This _manual_ is located at [https://github.com/losehu/uv-k5-bootloader-custom/wiki](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
 
