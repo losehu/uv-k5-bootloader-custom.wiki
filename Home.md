@@ -34,7 +34,7 @@ If this project has been helpful to you, consider sponsoring to support further 
 
 # Translations
 
-The Wiki can be translated into other languages using Google translate. Several languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
+The Wiki is written in _English_ language and can be translated into other languages using _Google translate_. Several languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
 
 * [中文翻译 / Chinese translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=zh-TW&_x_tr_hl=zh-TW&_x_tr_pto=wapp)
 * [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
