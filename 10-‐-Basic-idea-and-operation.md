@@ -4,12 +4,6 @@
 
 Replace the BL24C64 with an even bigger EEPROM and store multiple firmwares, and write a bootloader allowing you to flash them from EEPROM to chip flash on the fly.
 
-**LOSEHU_BASE_BOOT** is the _new base bootloader_ used to replace the official Quansheng bootloader.
-
-The bootloader file L_BLXXX.bin generated after running make in the main directory is stored in EEPROM and loaded into RAM by the base bootloader.
-
-L_BLXXX.bin performs functions such as (the original) _serial port firmware flashing_ and _firmware switching_ (new function).
-
 # NEW Bootloader for _Firmware Switching_
 
 
