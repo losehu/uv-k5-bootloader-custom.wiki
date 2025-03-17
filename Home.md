@@ -1,4 +1,5 @@
 [<img align="left" width="175" src="https://github.com/user-attachments/assets/b51afc6d-9f0e-4d00-975c-853c5989c91d">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
+
 <br>
 
 # Welcome to the _UV-K5-Bootloader-custom_ wiki!
@@ -15,10 +16,12 @@ _Feel free to read along_
 <br>
 
 
+Bootloader costs an investment of less than 10 euros (2 eeproms and ST-linkV2 interface), some de-soldering and programming your radio via a dedicated web-interface. 
 
 The purpose of this Wiki is an _Online manual_ for the project _**UV-K5-Bootloader-custom**_
 
 ![LOSEHU UVK5 Custom Bootloader](https://github.com/user-attachments/assets/17df96f2-4069-4469-8f0f-c95d69899393)
+![Losehu Boot-screen](https://github.com/user-attachments/assets/66604a86-f4fb-48e8-ad14-14f39334fb94)
 
 
 On the right you will see a _table of contents_ with a logical structure and sub-chapters
