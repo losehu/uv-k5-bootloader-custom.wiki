@@ -1,4 +1,4 @@
-# Boot after reset
+# Boot after reset (Flash 64Kb)
 
 # Flash (internal CPU)
 
