@@ -7,7 +7,7 @@
 
 <br>
 
-[<img align="right" width="90" src="https://github.com/user-attachments/assets/6cdfddad-503e-453c-8fff-ee52b52c97ad">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
+[<img align="right" width="80" src="https://github.com/user-attachments/assets/6cdfddad-503e-453c-8fff-ee52b52c97ad">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
 <br>
 
 **The wiki is continuously updated as the project continues to develop.** 
