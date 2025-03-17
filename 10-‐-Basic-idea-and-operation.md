@@ -1,4 +1,8 @@
 [<img align="right" width="235" src="https://github.com/user-attachments/assets/ad194370-ccc3-45c7-949e-5bdf297b6ddb">](https://github.com/losehu/uv-k5-bootloader-custom/wik)
+<br>
+# Basic idea
+
+Replace the BL24C64 with an even bigger EEPROM (2MB) and store multiple firmwares, and write a bootloader allowing you to flash them from EEPROM to chip flash on the fly.
 
 # NEW Bootloader for Quansheng UVK5 _Firmware Switching_
 
