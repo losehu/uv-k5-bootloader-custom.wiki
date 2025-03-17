@@ -1,5 +1,5 @@
 [<img align="left" width="175" src="https://github.com/user-attachments/assets/b51afc6d-9f0e-4d00-975c-853c5989c91d">](https://github.com/losehu/uv-k5-bootloader-custom/wiki)
-[<img align="right" width="270" src="https://github.com/user-attachments/assets/ad194370-ccc3-45c7-949e-5bdf297b6ddb">](https://github.com/losehu/uv-k5-bootloader-custom/wik)
+[<img align="right" width="200" src="https://github.com/user-attachments/assets/ad194370-ccc3-45c7-949e-5bdf297b6ddb">](https://github.com/losehu/uv-k5-bootloader-custom/wik)
 
 <br>
 
