@@ -8,7 +8,7 @@
 
 # Eeprom (external) Original (64Kb)
 
-# Eeprom (external) Multiboot (2Mb) 
+# Eeprom (external) Multiboot (2x2Mb) 
 
 Description from this file [EEPROM allocation instructions](https://github.com/losehu/uv-k5-bootloader-custom/blob/main/eeprom_add.md#eeprom%E5%88%86%E9%85%8D%E8%AF%B4%E6%98%8E)
 
