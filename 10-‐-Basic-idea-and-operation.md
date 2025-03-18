@@ -1,12 +1,12 @@
 [<img align="right" width="235" src="https://github.com/user-attachments/assets/ad194370-ccc3-45c7-949e-5bdf297b6ddb">](https://github.com/losehu/uv-k5-bootloader-custom/wik)
 <br>
 # Basic idea
-Customize the radio so that a _Selection of multiple firmwares_ is possible.
+Customize the radio so that a :sparkles:_Selection of multiple firmwares_:sparkles: is possible.
 
 ## challenge: Flash boundary condition
 The radio has a limited internal memory (60Kb) to store the working program (firmware is stored in flash memory of the processor). This flash-size cannot be increased.
 
-## the solution: :sparkles:Trick:sparkles:
+## the solution: 'Trick'
 Booting the radio from Eeprom is not possible, but reading/writing data from it is possible.
 We achieve this in several steps.
 1. To fill the library, a "Special firmware" is needed that can "address 4Mb" instead of 64Kb.
