@@ -2,9 +2,10 @@
 
 <br>
 
-# Boot after reset (Flash 64Kb)
-
-# Flash (internal CPU)
+# CPU boots from Flash 
+Flash size 64Kb and is internal the CPU
+* Bootloader start-adress ?
+* Firmware start-adress ? Size max. 60Kb.
 
 # Eeprom (external) Original (64Kb)
 
