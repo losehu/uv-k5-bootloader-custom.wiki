@@ -17,6 +17,13 @@
 It is already described in a document, but the steps will be described and explained here below.
 
 ## Make Calibration and configuration backup.
+> [!IMPORTANT]
+>Don't miss this step. Always keep a backup of calibration data.
+
+Use k5prog-win or K5Web to backup Calibration Data. Keep this file save!
+
+<img width="500" src="https://github.com/user-attachments/assets/74773f1e-ab48-424a-9208-fbf6ac15c95e" hspace="50" >
+
 ## Stack 2 x M24M02RD EEPROMs.
 
 The M24M02 is a **2-Mbit** I2C serial access EEPROM (electrically erasable programmable memory) organized as 256 K × 8 bits.
@@ -33,7 +40,31 @@ When not connected (left floating), this input is read as low (0).
 
 <img width="300" src="https://github.com/user-attachments/assets/3b71a532-3b66-46d5-8725-625aafa0fd25" hspace="50" >
 
+### Remove the PCB
+The EEPROM is located at the back of the PCB. There are 5 screws (2 of them are located behind the LCD).
+Once the 2 screws behind the LCD are removed. Reattach the LCD to the PCB to prevent the flat cable from being damaged.
+
+### Replace the EEPROM
+Desolder the original chip BL24C64 (64Kb) and solder the 2Mib chip. Be careful to keep the same orientation.
+
+<img width="500" src="https://github.com/user-attachments/assets/e1a27662-c20f-4da1-9ecb-5f7877fc2c5c" hspace="50" >
+
+#### Add the second EEPROM (PCB version R51-V1.8)
+The radio I modded is a UV-K5(99) and it came with a PCB version R51-V1.8. On this PCB there is already a populated footprint for another EEPROM.
+
+<img width="500" src="https://github.com/user-attachments/assets/e85c6ce5-9bee-459b-9073-31e7333032e9" hspace="50" >
+
+#### For older PCB versions 
+
+If there is not an extra location to solder the 2nd chip, you need to solder jumper wires between the two chips or try to put second chip on top.
+
+Connect all the pads of the two chips in parallel (pad 1 to pad1, pad 2 to pad 2 e.t.c), except pad 3.
+
+Pad 3 on the 1st EEPROM is connected to ground. Pad 3 on the 2nd EEPROM should be pulled up to Vcc. Put a jumper or a 10K resistor between pad 3 and pad 8 on the 2nd chip.
+
 ## Load LOSEHU132H firmware.
+
+??? hiero ???
 Before you can use k5web to flash the flashfirms, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
 
 The only one that worked for me was one you make in DIY section of k5WEB, i selected Chinese for top 2 options, and left everything else default, the firmware generated had like 400000 or something in the name. 
