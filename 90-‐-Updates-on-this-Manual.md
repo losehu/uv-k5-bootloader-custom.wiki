@@ -9,6 +9,12 @@ On this page you can see how up to date the wiki is.
 
 <br>
 
+# Improvement proposals
+
+If you have an idea, [create an Issue with label [Documentation]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
+
+<br> 
+
 **************************************************
 
 * New text can be placed here below in draft as _proposal_ and for _testing layout_.
