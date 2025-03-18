@@ -110,15 +110,13 @@ With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicico
 
 ## Replace the official bootloader
 
-
-## Use ST-LINK to flash the LOSEHU bootloader.
-Requires ST-Link（or J-Link）to flash new bootloader into UVK5’s FLASH (DP32G030 chip)
+Use ST-LINK interface or J-Link）to flash the LOSEHU bootloader into the MCU-Flash (DP32G030 chip)
 
 Due to language requirements (Chinese input method), approximately 150KB is needed, so this bootloader is only suitable for UVK5 with 4Mib (512KB) EEPROM.
 
 ### Solder some wires to the PCB to realise connectivity to the ST-Link
 
-<img width="300" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="50" >
 
 ### Replace the official bootloader
 
