@@ -158,11 +158,9 @@ Due to flash size limitations, individual firmware size should not exceed 60KB.
 
 <br>
 
-> **Note**:  
->
-> If it stucks for a while and it's not rebooting you might have forgotten to restore the calibration data.
->
-> Bootloader issues: If you have any issues with the bootloader you can restore the official bootloader.
->* Run `qs_bootloader.bat` (found in bl-toolkit folder)
+> **Note**
+> * If it stucks for a while and it's not rebooting you might have forgotten to restore the calibration data.
+> * If you have any issues with the bootloader you can restore the _official bootloader._
+>   * Run `qs_bootloader.bat` (found in bl-toolkit folder)
 
 
