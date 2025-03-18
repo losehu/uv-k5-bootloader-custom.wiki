@@ -47,7 +47,7 @@ The same as Original, but with :sparkles:_Selection of multiple firmwares_:spark
 * Due to _flash size limitations_, individual firmware size should not exceed _60KB_.
 * Requires ST-Link（or J-Link）to flash the new bootloader into UVK5's flash.
 ## Instructions
-* Refer to the _**losehu Bootloader Manual**_.pdf in section [Documentation](https://github.com/losehu/uv-k5-bootloader-custom/wiki/60-%E2%80%90-Documentation)
+* See chapter [40 ‐ Step‐by‐step plan](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan) or read the original _**losehu Bootloader Manual**_.pdf in section [Documentation](https://github.com/losehu/uv-k5-bootloader-custom/wiki/60-%E2%80%90-Documentation)
 *  `LOSEHU_BASE_BOOT` is the base bootloader used to replace the official Quansheng bootloader.
 *  The bootloader file `L_BLXXX.bin` generated after running `make` in the main directory is stored in Eeprom and loaded into RAM by the base bootloader.
 *  `L_BLXXX.bin` performs functions such as serial port firmware flashing and firmware switching.
