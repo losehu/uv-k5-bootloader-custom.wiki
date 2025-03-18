@@ -16,7 +16,7 @@
 
 It is already described in a document, but the steps will be described and explained here below.
 
-## Make Calibration and Configuration backup.
+## Make Calibration and Configuration backup
 > [!IMPORTANT]
 > * Don't miss this step. Always keep a backup of calibration data.
 > * For all steps below, _**use Google Chrome as browser**_
@@ -28,7 +28,7 @@ Use [k5prog-win](https://github.com/OneOfEleven/k5prog-win) or [K5Web](https://k
 
 <img width="500" src="https://github.com/user-attachments/assets/74773f1e-ab48-424a-9208-fbf6ac15c95e" hspace="30" >
 
-## Stack 2 x M24M02RD EEPROMs.
+## Stack 2 x M24M02RD EEPROMs
 
 The M24M02 is a **2-Mbit** I2C serial access EEPROM (electrically erasable programmable memory) organized as 256 K × 8 bits.
 
@@ -67,7 +67,7 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 
 ** :sparkles:_I will insert a photo here_ :sparkles:**
 
-## Load LOSEHU132H firmware.
+## Load LOSEHU132H firmware
 
 Before you can use k5web to program the firmwares into Eeprom, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
 
@@ -94,7 +94,7 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 
 <img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="30" >
 
-## Re-store the Calibration and Configuration.
+## Re-store the Calibration and Configuration
 
 In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool, 
 1. * Power-ON the radio in _normal mode_ and Press `Connect` and. 
@@ -108,7 +108,7 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 
 ** :sparkles:_I will insert a photo here_ :sparkles:**
 
-## Go to Multi-boot and write the Eeprom.
+## Go to Multi-boot and write the Eeprom
 
 With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicicode.com/#/tool/bl) tool and click `Write to device`.
 
