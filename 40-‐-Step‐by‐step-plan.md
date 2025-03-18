@@ -120,11 +120,17 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 
 ### Replace the official bootloader
 
-* Download and install the ST-Link driver
+* Download and install the [ST-Link](https://www.st.com/en/development-tools/stsw-link009.html) driver
 * Connect with the ST-Link and turn on the radio in _flashing mode_
 
-* Download the latest bootlader.
-* Run losehu_bootloader.bat (found in bl-toolkit folder)
+<img width="500" src="https://github.com/user-attachments/assets/58cb6acd-5c9c-44f3-9442-fb1d53f0ecd7" hspace="50" >
+
+### Flash the losehu bootloader
+
+* Download the [latest bootlader](https://github.com/losehu/uv-k5-bootloader-custom/releases).
+* Run `losehu_bootloader.bat` (found in bl-toolkit folder)
+
+<img width="500" src="https://github.com/user-attachments/assets/58c01d27-7fad-4bb0-b56a-21f3f6e7528f" hspace="50" >
 
 ### De-solder the wires
 
