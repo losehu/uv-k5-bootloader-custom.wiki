@@ -75,16 +75,41 @@ You must do this _before you flash the bootloader MCU_ on the radio using ST Lin
 
 <img width="500" src="https://github.com/user-attachments/assets/bd615848-178d-461d-8728-430586db02ef" hspace="50" >
 
-> [!INFO]
-> You need to flash this firmware to access the 4Mib EEPROM and write the firmwares
-of your choice.
+> **Note**: You need to flash this firmware to access the 4Mib EEPROM and write the firmwares of your choice.
 
-## Re-store the calibration and configuration.
+<img width="500" src="https://github.com/user-attachments/assets/1d0e5f0c-9947-47b2-a9bf-bdfcbba4b7cc" hspace="50" >
+
+* Click on `Download` to flash it with the tool of your choice or `Generate` to go directly to
+K5Web [Flasher](https://k5.vicicode.com/#/tool/flash). 
+
+* Put the radio in _flash mode_ and `Flash` the firmware.
+
+<img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="50" >
+
+*  _Optionally _install the _**Chinese font library**_ if you intend to use this firmware
+
+<img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="50" >
+
+## Re-store the Calibration and Configuration.
+
+In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool, 
+1. * Power-ON the radio in _normal mode_ and Press `Connect` and. 
+1. * Press `Restore Calibration`to restore your previously saved callibration.
+1. * Optionally you can click on `Restore Config` to restore your previously saved configuration.
+
+<img width="500" src="https://github.com/user-attachments/assets/429c2881-e436-4f58-be7d-cbba377e2136" hspace="50" >
 
 ## Check the EEPROM status
 It must be 512KB (4Mbit). Use https://k5.vicicode.cn/#/chirp/base
 
-## Go to Multi-boot and write the EEPROM.
+## Go to Multi-boot and write the Eeprom.
+
+With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicicode.com/#/tool/bl) tool and click `Write to device`.
+
+<img width="500" src="https://github.com/user-attachments/assets/d5728fb4-0e6c-4f48-a7af-007bb8932267" hspace="50" >
+
+## Replace the official bootloader
+
 
 ## Use ST-LINK to flash the LOSEHU bootloader.
 Requires ST-Link（or J-Link）to flash new bootloader into UVK5’s FLASH (DP32G030 chip)
