@@ -65,7 +65,7 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 * Connect all the pads of the two chips in parallel (pad 1 to pad1, pad 2 to pad 2 e.t.c), except pad 3.
 * Pad 3 on the 1st EEPROM is connected to ground. Pad 3 on the 2nd EEPROM should be pulled up to Vcc. Put a jumper or a 10K resistor between pad 3 and pad 8 on the 2nd chip.
 
-**_I will insert a photo here_**
+** :sparkles:_I will insert a photo here_ :sparkles:**
 
 ## Load LOSEHU132H firmware.
 
@@ -104,7 +104,9 @@ In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool,
 <img width="500" src="https://github.com/user-attachments/assets/429c2881-e436-4f58-be7d-cbba377e2136" hspace="30" >
 
 ## Check the EEPROM status
-It must be 512KB (4Mbit). Use https://k5.vicicode.cn/#/chirp/base
+It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#/chirp/base)
+
+** :sparkles:_I will insert a photo here_ :sparkles:**
 
 ## Go to Multi-boot and write the Eeprom.
 
