@@ -12,7 +12,7 @@ We achieve this in several steps.
 1. To fill the library, a "Special firmware" is needed that can "address 4Mb" instead of 64Kb.
 1. In order to be able to choose which firmware is selected from Eeprom, the bootloader is modified. 
 1. The new bootloader must be uploaded into the processor via an ST-link interface. 
-1. The selection choice only becomes available if the M-key is pressed during power ON
+1. The selection choice only becomes available if the `M`-key is pressed during power ON
 
 # How to Expand memory?
 The flash memory is located in the processor and cannot be expanded.
@@ -30,7 +30,7 @@ Replace the BL24C64 with an even bigger Eeprom and store multiple firmwares, and
 * Hidden menu is activated by holding `PTT` + `SIDE BUTTON` 1 while turning on the radio and then Release All Keys. This enables additional menu items.
 
 ## The _NEW _behavior
-The same as Original, but with "firmware selection" when M-key is pressed during power ON.
+The same as Original, but with "firmware selection" when `M`-key is pressed during power ON.
 
 
 
