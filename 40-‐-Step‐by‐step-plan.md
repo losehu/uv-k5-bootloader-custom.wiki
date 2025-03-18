@@ -124,8 +124,6 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 
 <img width="500" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="30" >
 
-### Replace the official bootloader
-
 * Download and install the [ST-Link](https://www.st.com/en/development-tools/stsw-link009.html) driver
 * Connect with the ST-Link and turn on the radio in _flashing mode_
 
