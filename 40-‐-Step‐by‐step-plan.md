@@ -56,11 +56,10 @@ The radio I modded is a UV-K5(99) and it came with a PCB version R51-V1.8. On th
 
 #### For older PCB versions 
 
-If there is not an extra location to solder the 2nd chip, you need to solder jumper wires between the two chips or try to put second chip on top.
+If there is not an extra location to solder the 2nd chip, you need to solder jumper wires between the two chips or try to put second chip on top (if that fits into the casing ?)
 
-Connect all the pads of the two chips in parallel (pad 1 to pad1, pad 2 to pad 2 e.t.c), except pad 3.
-
-Pad 3 on the 1st EEPROM is connected to ground. Pad 3 on the 2nd EEPROM should be pulled up to Vcc. Put a jumper or a 10K resistor between pad 3 and pad 8 on the 2nd chip.
+* Connect all the pads of the two chips in parallel (pad 1 to pad1, pad 2 to pad 2 e.t.c), except pad 3.
+* Pad 3 on the 1st EEPROM is connected to ground. Pad 3 on the 2nd EEPROM should be pulled up to Vcc. Put a jumper or a 10K resistor between pad 3 and pad 8 on the 2nd chip.
 
 ## Load LOSEHU132H firmware.
 
