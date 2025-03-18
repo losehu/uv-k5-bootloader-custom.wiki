@@ -8,6 +8,8 @@
 
 # Eeprom (external) Original (64Kb)
 
+[Eeprom-map of UVK5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/UV%E2%80%90K5_-EEPROM)
+
 # Eeprom (external) Multiboot (2x2Mb) 
 
 Description from this file [EEPROM allocation instructions](https://github.com/losehu/uv-k5-bootloader-custom/blob/main/eeprom_add.md#eeprom%E5%88%86%E9%85%8D%E8%AF%B4%E6%98%8E)
