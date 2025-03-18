@@ -18,7 +18,7 @@ The Wiki is _**under construction**_
 
 # Improvement proposals
 
-If you have an idea, [create an Issue with label [Documentation]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
+If you have an idea to improve the Wiki, [create an Issue with label [Documentation]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
 
 <br> 
 
