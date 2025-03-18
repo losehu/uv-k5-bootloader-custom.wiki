@@ -90,7 +90,7 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 
 <img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="30" >
 
-*  _Optionally _install the _**Chinese font library**_ if you intend to use this firmware
+*  _Optionally_ install the _**Chinese font library**_ if you intend to use this firmware.
 
 <img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="30" >
 
