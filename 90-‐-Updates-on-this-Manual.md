@@ -2,4 +2,16 @@
 
 <br>
 
-...
+On this page you can see how up to date the wiki is. 
+
+> [!NOTE] 
+> This is all a hobby. Also maintaining and updating the Wiki.
+
+<br>
+
+**************************************************
+
+* New text can be placed here below in draft as _proposal_ and for _testing layout_.
+
+   * Empty ...... that means I am DONE !
+![ready](https://github.com/user-attachments/assets/6aeb5b0d-1d75-4927-9eeb-db4f6040c1a4)
