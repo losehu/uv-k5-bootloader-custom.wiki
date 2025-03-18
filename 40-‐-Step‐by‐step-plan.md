@@ -22,7 +22,7 @@ It is already described in a document, but the steps will be described and expla
 
 Use k5prog-win or K5Web to backup Calibration Data. Keep this file save!
 
-<img width="500" src="https://github.com/user-attachments/assets/74773f1e-ab48-424a-9208-fbf6ac15c95e" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/74773f1e-ab48-424a-9208-fbf6ac15c95e" hspace="30" >
 
 ## Stack 2 x M24M02RD EEPROMs.
 
@@ -38,7 +38,7 @@ This input signal is used to set the value that is to be looked for on the least
 This input must be tied to VCC or VSS, to establish the device select code as shown in Figure 4.
 When not connected (left floating), this input is read as low (0).
 
-<img width="300" src="https://github.com/user-attachments/assets/3b71a532-3b66-46d5-8725-625aafa0fd25" hspace="50" >
+<img width="300" src="https://github.com/user-attachments/assets/3b71a532-3b66-46d5-8725-625aafa0fd25" hspace="30" >
 
 ### Remove the PCB
 The EEPROM is located at the back of the PCB. There are 5 screws (2 of them are located behind the LCD).
@@ -47,12 +47,12 @@ Once the 2 screws behind the LCD are removed. Reattach the LCD to the PCB to pre
 ### Replace the EEPROM
 Desolder the original chip BL24C64 (64Kb) and solder the 2Mib chip. Be careful to keep the same orientation.
 
-<img width="500" src="https://github.com/user-attachments/assets/e1a27662-c20f-4da1-9ecb-5f7877fc2c5c" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/e1a27662-c20f-4da1-9ecb-5f7877fc2c5c" hspace="30" >
 
 #### Add the second EEPROM (PCB version R51-V1.8)
 The radio I modded is a UV-K5(99) and it came with a PCB version R51-V1.8. On this PCB there is already a populated footprint for another EEPROM.
 
-<img width="500" src="https://github.com/user-attachments/assets/e85c6ce5-9bee-459b-9073-31e7333032e9" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/e85c6ce5-9bee-459b-9073-31e7333032e9" hspace="30" >
 
 #### For older PCB versions 
 
@@ -73,22 +73,22 @@ You must do this _before you flash the bootloader MCU_ on the radio using ST Lin
 
 * Go to LOSEHU DIY and select the Chinese Channel Name. This firmware requires a 4Mib EEPROM installed and its name ends with 400000000.
 
-<img width="500" src="https://github.com/user-attachments/assets/bd615848-178d-461d-8728-430586db02ef" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/bd615848-178d-461d-8728-430586db02ef" hspace="30" >
 
 > **Note**: You need to flash this firmware to access the 4Mib EEPROM and write the firmwares of your choice.
 
-<img width="500" src="https://github.com/user-attachments/assets/1d0e5f0c-9947-47b2-a9bf-bdfcbba4b7cc" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/1d0e5f0c-9947-47b2-a9bf-bdfcbba4b7cc" hspace="30" >
 
 * Click on `Download` to flash it with the tool of your choice or `Generate` to go directly to
 K5Web [Flasher](https://k5.vicicode.com/#/tool/flash). 
 
 * Put the radio in _flash mode_ and `Flash` the firmware.
 
-<img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="30" >
 
 *  _Optionally _install the _**Chinese font library**_ if you intend to use this firmware
 
-<img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="30" >
 
 ## Re-store the Calibration and Configuration.
 
@@ -97,7 +97,7 @@ In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool,
 1. * Press `Restore Calibration`to restore your previously saved callibration.
 1. * Optionally you can click on `Restore Config` to restore your previously saved configuration.
 
-<img width="500" src="https://github.com/user-attachments/assets/429c2881-e436-4f58-be7d-cbba377e2136" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/429c2881-e436-4f58-be7d-cbba377e2136" hspace="30" >
 
 ## Check the EEPROM status
 It must be 512KB (4Mbit). Use https://k5.vicicode.cn/#/chirp/base
@@ -106,7 +106,7 @@ It must be 512KB (4Mbit). Use https://k5.vicicode.cn/#/chirp/base
 
 With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicicode.com/#/tool/bl) tool and click `Write to device`.
 
-<img width="500" src="https://github.com/user-attachments/assets/d5728fb4-0e6c-4f48-a7af-007bb8932267" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/d5728fb4-0e6c-4f48-a7af-007bb8932267" hspace="30" >
 
 ## Replace the official bootloader
 
@@ -116,21 +116,21 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 
 ### Solder some wires to the PCB to realise connectivity to the ST-Link
 
-<img width="500" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="30" >
 
 ### Replace the official bootloader
 
 * Download and install the [ST-Link](https://www.st.com/en/development-tools/stsw-link009.html) driver
 * Connect with the ST-Link and turn on the radio in _flashing mode_
 
-<img width="500" src="https://github.com/user-attachments/assets/58cb6acd-5c9c-44f3-9442-fb1d53f0ecd7" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/58cb6acd-5c9c-44f3-9442-fb1d53f0ecd7" hspace="30" >
 
 ### Flash the losehu bootloader
 
 * Download the [latest bootlader](https://github.com/losehu/uv-k5-bootloader-custom/releases).
 * Run `losehu_bootloader.bat` (found in bl-toolkit folder)
 
-<img width="500" src="https://github.com/user-attachments/assets/58c01d27-7fad-4bb0-b56a-21f3f6e7528f" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/58c01d27-7fad-4bb0-b56a-21f3f6e7528f" hspace="30" >
 
 ### De-solder the wires
 
@@ -144,7 +144,7 @@ Due to flash size limitations, individual firmware size should not exceed 60KB.
 
 > **Note**: You need to have Losehu firmware flashed to use K5Web Multi-Booting tool to be able to address the 4Mb.
 
-<img width="500" src="https://github.com/user-attachments/assets/f4185161-af26-436b-84e2-a79c9bf5fb6c" hspace="50" >
+<img width="800" src="https://github.com/user-attachments/assets/f4185161-af26-436b-84e2-a79c9bf5fb6c" hspace="30" >
 
 ## Test flashing using Eeprom
 
@@ -152,7 +152,7 @@ Due to flash size limitations, individual firmware size should not exceed 60KB.
 * You should see a _list of the installed firmwares_ in EEPROM.
 * _**Select**_ your choice with the `arrows` and use the `Menu` button to start flashing. _It takes less than 10 seconds_. 
 
-<img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="50" >
+<img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="30" >
 
 <br>
 
