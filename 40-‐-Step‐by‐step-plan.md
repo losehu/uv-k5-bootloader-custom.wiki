@@ -137,5 +137,24 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 ## Now load firmwares to the loader and write to the device.
 Due to flash size limitations, individual firmware size should not exceed 60KB.
 
+* Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl) with the radio connected in _normal mode_.
+* Click `Select Firmware` and open the firmwares you want to write (up to 4 files).
+* Drag each one on the first white square.
+* Click `Write to device` to write all of them.
 
-...
+> **Note**: You need to have Losehu firmware flashed to use K5Web Multi-Booting tool to be able to address the 4Mb.
+
+<img width="500" src="https://github.com/user-attachments/assets/f4185161-af26-436b-84e2-a79c9bf5fb6c" hspace="50" >
+
+## Test flashing using Eeprom
+
+Turn on the radio with the Menu button pressed. You should see a list of the installed
+firmwares in EEPROM. Select you choice with the arrows and use the Menu button to start
+flashing. If it stucks for a while and it's not rebooting you might have forgotten to restore
+the calibration data.
+
+<img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="50" >
+
+
+
+
