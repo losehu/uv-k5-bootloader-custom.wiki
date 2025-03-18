@@ -18,7 +18,8 @@ It is already described in a document, but the steps will be described and expla
 
 ## Make Calibration and Configuration backup.
 > [!IMPORTANT]
->Don't miss this step. Always keep a backup of calibration data.
+> * Don't miss this step. Always keep a backup of calibration data.
+> * For all steps below, _**use Google Chrome as browser**_
 
 Use [k5prog-win](https://github.com/OneOfEleven/k5prog-win) or [K5Web](https://k5.vicicode.com/#/chirp/base) 
 1. Turn on the radio in normal mode and connect the USB cable.
@@ -32,7 +33,7 @@ Use [k5prog-win](https://github.com/OneOfEleven/k5prog-win) or [K5Web](https://k
 The M24M02 is a **2-Mbit** I2C serial access EEPROM (electrically erasable programmable memory) organized as 256 K × 8 bits.
 
 > [!IMPORTANT]
->Beware of orientation on the PCB (the other way around).
+>Beware of orientation of the Eeprom-IC on the PCB (the other way around).
 
 We use 2 eeproms soldered in parallel, except pin 3. 
 
@@ -64,28 +65,28 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 * Connect all the pads of the two chips in parallel (pad 1 to pad1, pad 2 to pad 2 e.t.c), except pad 3.
 * Pad 3 on the 1st EEPROM is connected to ground. Pad 3 on the 2nd EEPROM should be pulled up to Vcc. Put a jumper or a 10K resistor between pad 3 and pad 8 on the 2nd chip.
 
+**_I will insert a photo here_**
+
 ## Load LOSEHU132H firmware.
 
 Before you can use k5web to program the firmwares into Eeprom, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
 
-The only one that worked for me was one you make in DIY section of k5WEB.
+The only one that worked for me was one you make in a special made DIY section of k5WEB. 
 
 I selected Chinese for top 2 options, and left everything else default, the firmware generated had like 400000 or something in the name. 
 
 You must do this _before you flash the bootloader MCU_ on the radio using ST Link, otherwise it wont boot until you put original bootloader back on. 
 
-* Go to LOSEHU DIY and select the Chinese Channel Name. This firmware requires a 4Mib EEPROM installed and its name ends with 400000000.
+With this firmware we will be able to access the 4Mb EEPROM and write the firmwares of your choice.
+
+* Go to [LOSEHU DIY](https://k5.vicicode.com/#/idea/losehu) and select the `Chinese Channel Name`. This firmware name ends with 400000000.
 
 <img width="500" src="https://github.com/user-attachments/assets/bd615848-178d-461d-8728-430586db02ef" hspace="30" >
 
-> **Note**: You need to flash this firmware to access the 4Mib EEPROM and write the firmwares of your choice.
+* Click on `Generate` to go directly to [K5Web Flasher](https://k5.vicicode.com/#/tool/flash)
+  * or (optional) `Download` to flash it with the tool of your choice. 
 
-<img width="500" src="https://github.com/user-attachments/assets/1d0e5f0c-9947-47b2-a9bf-bdfcbba4b7cc" hspace="30" >
-
-* Click on `Download` to flash it with the tool of your choice or `Generate` to go directly to
-K5Web [Flasher](https://k5.vicicode.com/#/tool/flash). 
-
-* Put the radio in _flash mode_ and `Flash` the firmware.
+* Put the radio in _flash mode_ and click `Flash` to store the firmware in the flash memory of the radio.
 
 <img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="30" >
 
@@ -113,7 +114,7 @@ With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicico
 
 ## Replace the official bootloader
 
-Use ST-LINK interface or J-Link）to flash the LOSEHU bootloader into the MCU-Flash (DP32G030 chip)
+Use ST-LINK interface or J-Link）to flash the LOSEHU bootloader into the MCU-Flash (DP32G030 chip).
 
 Due to language requirements (Chinese input method), approximately 150KB is needed, so this bootloader is only suitable for UVK5 with 4Mib (512KB) EEPROM.
 
