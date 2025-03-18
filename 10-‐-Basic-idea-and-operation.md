@@ -6,7 +6,7 @@ Customize the radio so that a _Selection of multiple firmwares_ is possible.
 ## challenge: Flash boundary condition
 The radio has a limited internal memory (60Kb) to store the working program (firmware is stored in flash memory of the processor). This flash-size cannot be increased.
 
-## the solution: :sparkles:Trick"
+## the solution: :sparkles:Trick:sparkles:
 Booting the radio from Eeprom is not possible, but reading/writing data from it is possible.
 We achieve this in several steps.
 1. To fill the library, a "Special firmware" is needed that can "address 4Mb" instead of 64Kb.
