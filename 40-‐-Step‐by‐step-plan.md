@@ -149,7 +149,7 @@ Due to flash size limitations, individual firmware size should not exceed 60KB.
 ## Test flashing using Eeprom
 
 * Turn on the radio with the `Menu` button pressed. 
-* You should see a list of the installed firmwares in EEPROM.
+* You should see a _list of the installed firmwares_ in EEPROM.
 * _**Select**_ your choice with the `arrows` and use the `Menu` button to start flashing. _It takes less than 10 seconds_. 
 
 <img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="50" >
