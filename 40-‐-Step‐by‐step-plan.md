@@ -16,11 +16,14 @@
 
 It is already described in a document, but the steps will be described and explained here below.
 
-## Make Calibration and configuration backup.
+## Make Calibration and Configuration backup.
 > [!IMPORTANT]
 >Don't miss this step. Always keep a backup of calibration data.
 
-Use k5prog-win or K5Web to backup Calibration Data. Keep this file save!
+Use [k5prog-win](https://github.com/OneOfEleven/k5prog-win) or [K5Web](https://k5.vicicode.com/#/chirp/base) 
+1. Turn on the radio in normal mode and connect the USB cable.
+1. Click on `Connect` and then `Backup Calibration`.
+1. `Backup Config`uration also.
 
 <img width="500" src="https://github.com/user-attachments/assets/74773f1e-ab48-424a-9208-fbf6ac15c95e" hspace="30" >
 
