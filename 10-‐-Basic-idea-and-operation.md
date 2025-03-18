@@ -1,11 +1,36 @@
 [<img align="right" width="235" src="https://github.com/user-attachments/assets/ad194370-ccc3-45c7-949e-5bdf297b6ddb">](https://github.com/losehu/uv-k5-bootloader-custom/wik)
 <br>
 # Basic idea
+Customize the radio so that a _Selection of multiple firmwares_ is possible.
 
+### challenge: Flash boundary condition
+The radio has a limited internal memory (60Kb) to store the working program (firmware is stored in flash memory of the processor). This flash-size cannot be increased.
+
+### the solution: "Trick"
+Booting the radio from eeprom is not possible, but reading/writing data from it is possible.
+We achieve this in several steps.
+1. To fill the library, a "Special firmware" is needed that can "address 4Mb" instead of 64Kb.
+1. In order to be able to choose which firmware is selected from eeprom, the bootloader is modified. 
+1. The new bootloader must be uploaded into the processor via an ST-link interface. 
+1. The selection choice only becomes available if the M-key is pressed during power ON
+
+## The _original_ behavior
+* When you turn on the UVK5, it boots via a bootloader to the firmware in the flash memory.
+* If you hold the `PTT` while turning on, the bootloader stops and you can load other firmware into flash-memory.
+* Hidden menu is activated by holding `PTT` + `SIDE BUTTON` 1 while turning on the radio and then Release All Keys. This enables additional menu items.
+
+## The _NEW _behavior
+The same as Original, but with "firmware selection" when M-key is pressed during power ON.
+
+## How to expand memory?
+The flash memory is located in the processor and cannot be expanded.
+What can be adjusted is the external eeprom. This contains the channel list. After enlarging the eeprom, there is more space and a library for multiple firmwares can be placed behind the channel list.
+You cannot boot the radio from eeprom, but you can read/write data from it.
+
+This is how the idea came about ...
 Replace the BL24C64 with an even bigger EEPROM and store multiple firmwares, and write a bootloader allowing you to flash them from EEPROM to chip flash on the fly.
 
 # NEW Bootloader for _Firmware Switching_
-
 
 ## Function Description
 * Capable of reading firmware from EEPROM and writing it to flash, allowing switching between different firmware versions.
