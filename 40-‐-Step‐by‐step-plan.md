@@ -2,11 +2,11 @@
 
 <br>
 
-# These are the basic steps to join this feature
+# These are the Basic Steps to join this feature
 
 > 1. Make Calibration and configuration backup.
 > 1. Stack 2 x M24M02RD EEPROMs.
-> 1. Load LOSEHU132H firmware.
+> 1. Load LOSEHU firmware.
 > 1. Re-store the calibration and configuration.
 > 1. Check the EEPROM status to be 512KB (4Mbit). 
 > 1. Go to Multi-boot and write the EEPROM.
@@ -67,9 +67,9 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 
 ** :sparkles:_I will insert a photo here_ :sparkles:**
 
-## Load LOSEHU132H firmware
+## Load LOSEHU firmware
 
-Before you can use k5web to program the firmwares into Eeprom, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
+Before you can use [K5Web](https://k5.vicicode.com/#/chirp/base) to program the firmwares into Eeprom, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
 
 The only one that worked for me was one you make in a special made DIY section of k5WEB. 
 
