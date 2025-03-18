@@ -30,9 +30,7 @@ Replace the BL24C64 with an even bigger Eeprom and store multiple firmwares, and
 * _Hidden menu_ is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the radio and then Release All Keys. This enables _additional menu items_ in the firmware.
 
 ## The _NEW _behavior
-The same as Original, but with "firmware selection" when `M`-key is pressed during power ON.
-
-
+The same as Original, but with :sparkles:_Selection of multiple firmwares_:sparkles: when `M`-key is pressed during power ON.
 
 # NEW Bootloader for _Firmware Switching_
 
