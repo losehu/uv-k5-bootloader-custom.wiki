@@ -148,13 +148,17 @@ Due to flash size limitations, individual firmware size should not exceed 60KB.
 
 ## Test flashing using Eeprom
 
-Turn on the radio with the Menu button pressed. You should see a list of the installed
-firmwares in EEPROM. Select you choice with the arrows and use the Menu button to start
-flashing. If it stucks for a while and it's not rebooting you might have forgotten to restore
-the calibration data.
+* Turn on the radio with the `Menu` button pressed. 
+* You should see a list of the installed firmwares in EEPROM.
+* _**Select**_ your choice with the `arrows` and use the `Menu` button to start flashing. _It takes less than 10 seconds_. 
 
 <img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="50" >
 
+> **Note**:  
+> If it stucks for a while and it's not rebooting you might have forgotten to restore the calibration data.
 
+> Bootloader issues: If you have any issues with the bootloader you can restore the official bootloader.
+
+>* Run `qs_bootloader.bat` (found in bl-toolkit folder)
 
 
