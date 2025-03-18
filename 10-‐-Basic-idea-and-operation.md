@@ -14,7 +14,7 @@ We achieve this in several steps.
 1. The new bootloader must be uploaded into the processor via an ST-link interface. 
 1. The selection choice only becomes available if the M-key is pressed during power ON
 
-## How to Expand memory?
+# How to Expand memory?
 The flash memory is located in the processor and cannot be expanded.
 What can be adjusted is the external eeprom. This contains the channel list. After enlarging the eeprom, there is more space and a library for multiple firmwares can be placed behind the channel list.
 You cannot boot the radio from eeprom, but you can read/write data from it.
@@ -22,7 +22,7 @@ You cannot boot the radio from eeprom, but you can read/write data from it.
 This is how the idea came about ...
 Replace the BL24C64 with an even bigger EEPROM and store multiple firmwares, and write a bootloader allowing you to flash them from EEPROM to chip flash on the fly.
 
-## Bootloader
+# Bootloader
 
 ## The _original_ behavior
 * When you turn on the UVK5, it boots via a bootloader to the firmware in the flash memory.
