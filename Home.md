@@ -14,7 +14,7 @@ _Feel free to read along_
 <br>
 
 
-_Bootloader-custom_ costs an investment of less than 10 euros (2 eeproms and ST-linkV2 interface), some de-soldering and programming your radio via a dedicated web-interface. 
+Bootloader costs an _investment of less than 10 euros_ (2 eeproms and ST-linkV2 interface), some de-soldering and programming your radio via a dedicated web-interface. 
 
 The purpose of this Wiki is an _Online manual_ for the project _**UV-K5-Bootloader-custom**_
 
