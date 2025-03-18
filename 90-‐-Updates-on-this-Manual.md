@@ -12,6 +12,8 @@ On this page you can see how up to date the wiki is.
 # Status
 The Wiki is _**under construction**_
 
+  * Is Chapter 30 useful, or can this information be discarded?
+
 <br>
 
 # Improvement proposals
