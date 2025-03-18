@@ -8,8 +8,11 @@ On this page you can see how up to date the wiki is.
 > This is all a hobby. Also maintaining and updating the Wiki.
 
 <br>
+
 # Status
-The Wiki is under construction
+The Wiki is _**under construction**_
+
+<br>
 
 # Improvement proposals
 
