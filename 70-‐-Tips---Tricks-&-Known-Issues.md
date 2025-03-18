@@ -13,5 +13,6 @@ There are two more problems with the guidance now:
 > Press the M key to turn on the computer and enter the system switching menu, then select the system you want to enter. After the loading is complete, the system will restart. Pay attention to the time and press the side button 1. It has been tested that you can enter the hidden menu. Pay attention to the percentage of loaded firmware. It may restart before 100%, so pay attention to the timing.
 * Due to unknown reasons, some eeprom layouts will prevent the firmware from switching normally.
 
-
-
+# New Issue
+If you have an issue, [create an Issue with label [BUG or Question: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
+If you have an idea, [create an Issue with label [Documentation: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
