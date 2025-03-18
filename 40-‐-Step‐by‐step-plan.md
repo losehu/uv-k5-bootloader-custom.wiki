@@ -64,6 +64,7 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 ## Load LOSEHU132H firmware.
 
 ??? hiero ???
+
 Before you can use k5web to flash the flashfirms, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
 
 The only one that worked for me was one you make in DIY section of k5WEB, i selected Chinese for top 2 options, and left everything else default, the firmware generated had like 400000 or something in the name. 
