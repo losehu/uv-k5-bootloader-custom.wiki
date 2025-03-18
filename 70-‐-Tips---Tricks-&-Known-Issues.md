@@ -14,5 +14,5 @@ There are two more problems with the guidance now:
 * Due to unknown reasons, some eeprom layouts will prevent the firmware from switching normally.
 
 # New Issue
-If you have an issue, [create an Issue with label [BUG or Question: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
-If you have an idea, [create an Issue with label [Documentation: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
+* If you have an issue, [create an Issue with label [BUG or Question: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
+* If you have an idea, [create an Issue with label [Documentation: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
