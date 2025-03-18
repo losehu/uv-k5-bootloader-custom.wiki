@@ -27,7 +27,7 @@ Replace the BL24C64 with an even bigger Eeprom and store multiple firmwares, and
 ## The _original_ behavior
 * When you turn on the UVK5, it boots via a _bootloader _to the _firmware_ in the flash memory.
 * If you hold the `PTT` while turning on, the bootloader does not continue to the firmware, but you can load other firmware into flash-memory.
-* _Hidden menu_ is activated by holding `PTT` + `SIDE BUTTON` 1 while turning on the radio and then Release All Keys. This enables additional menu items.
+* _Hidden menu_ is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the radio and then Release All Keys. This enables _additional menu items_ in the firmware.
 
 ## The _NEW _behavior
 The same as Original, but with "firmware selection" when `M`-key is pressed during power ON.
