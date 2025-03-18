@@ -48,21 +48,20 @@ The same as Original, but with :sparkles:_Selection of multiple firmwares_:spark
 * Requires ST-Link（or J-Link）to flash the new bootloader into UVK5's flash.
 ## Instructions
 * See chapter [40 ‐ Step‐by‐step plan](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan) or read the original _**losehu Bootloader Manual**_.pdf in section [Documentation](https://github.com/losehu/uv-k5-bootloader-custom/wiki/60-%E2%80%90-Documentation)
-*  `LOSEHU_BASE_BOOT` is the base bootloader used to replace the official Quansheng bootloader.
-*  The bootloader file `L_BLXXX.bin` generated after running `make` in the main directory is stored in Eeprom and loaded into RAM by the base bootloader.
-*  `L_BLXXX.bin` performs functions such as serial port firmware flashing and firmware switching.
 
 # The principle of this bootloader in detail
  
-## Bootloader A
-1. **Bootloader A (4KB)**
+## Bootloader A (4KB)
+*  `LOSEHU_BASE_BOOT` is the base bootloader used to replace the official Quansheng bootloader.
    * Programmed using STLINK to replace the original bootloader.
    * Main functions:
      * **Press MENU while powering on**: Load Bootloader B from Eeprom into RAM and execute Bootloader B in RAM.
      * **Press PTT while powering on**: Enable firmware upgrade via the serial port.
 
-## Bootloader B
-2. **Bootloader B (about 12KB)**
+## Bootloader B (about 12KB)
+* The bootloader file `L_BLXXX.bin` generated after running `make` in the main directory.
+* With a special online web interface [ Multi-booting](https://k5.vicicode.com/#/tool/bl) _Bootloader B_ is stored in Eeprom 
+*  `L_BLXXX.bin` performs functions such as serial port _firmware flashing_ and _firmware switching_.
    * Stored in Eeprom.
    * Main functions:  
      * Select the firmware to load via the UI.
