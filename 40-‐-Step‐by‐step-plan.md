@@ -154,6 +154,8 @@ Due to flash size limitations, individual firmware size should not exceed 60KB.
 
 <img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="50" >
 
+<br>
+
 > **Note**:  
 >
 > If it stucks for a while and it's not rebooting you might have forgotten to restore the calibration data.
