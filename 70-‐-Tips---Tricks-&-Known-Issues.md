@@ -15,4 +15,4 @@ There are two more problems with the guidance now:
 
 # New Issue
 * If you have an issue, [create an Issue with label [BUG or Question: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
-* If you have an idea, [create an Issue with label [Documentation: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
+* If you have an issue on the Wiki, [create an Issue with label [Documentation: _Description_]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
