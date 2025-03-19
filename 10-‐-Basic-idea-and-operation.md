@@ -78,6 +78,7 @@ The same as Original, but with :sparkles:_Selection of multiple firmwares_:spark
           * Write (0x40010 + 32 * n)～(0x40010 + 32 * n+4) to flash
 
 ## Configuration File Management for Each Firmware _(not implemented yet)_
+At this moment _**All the firmware(s) share the same Configuration**_.
 1. **Backing up individual configuration files to Eeprom for each firmware** is a good idea. _**But not yet implemented**_
 2. However, the backup process takes a long time, meaning that switching firmware would take a long time, which does not align with my design concept. Currently, switching only takes 7 seconds.
 3. The size of each firmware’s configuration file is uncertain and difficult to manage. If possible, I would only consider backing up the first 8KB of content.
