@@ -16,11 +16,17 @@ _Feel free to read along_
 
 Bootloader costs an _investment of less than 10 euros_ (2 eeproms and ST-linkV2 interface), some de-soldering and programming your radio via a dedicated web-interface. 
 
+<br>
+
 The purpose of this Wiki is an _Online manual_ for the project _**UV-K5-Bootloader-custom**_.
+
+The Wiki describes the idea, theory, modification steps, documentation, tips and interesting links.
 
 On the right you will see a _table of contents_ with a logical structure and sub-chapters.
 
-The picture (below) shows the new boot menu with firmware selection.
+<br>
+
+The picture (below) shows the new **_Boot Menu with firmware Selection_**.
 
 <img width="400" src="https://github.com/user-attachments/assets/66604a86-f4fb-48e8-ad14-14f39334fb94" hspace="50" >
 
