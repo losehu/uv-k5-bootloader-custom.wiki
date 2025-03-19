@@ -59,7 +59,7 @@ The same as Original, but with :sparkles:_Selection of multiple firmwares_:spark
      * If `No key` is pressed, _start actual firmware_ in flash memory at address +4Kb
      * If **Pressed `PTT` while powering on**, _Enable firmware upgrade_ via the serial port.
        * _Programm code_ is "Read the key. If PTT is held down, 2 will be written at 0X01FF0".
-     * If **Pressed `MENU` while powering on**, no extra enabling
+     * If **Pressed `MENU` while powering on**, _no extra enabling_
      * Load Bootloader B from Eeprom into RAM.
      * Execute Bootloader B in RAM.
 ## Bootloader B (about 12KB)
@@ -67,10 +67,12 @@ The same as Original, but with :sparkles:_Selection of multiple firmwares_:spark
    * Stored in beginning of the Eeprom.
    * Programming in Eeprom requires special _Online Web interface_ [ Multi-booting](https://k5.vicicode.com/#/tool/bl) _Bootloader B_ 
    * Main functions:  
+     * Serial port _firmware flashing_ (original code).
      * Select the firmware to load via the UI.
      * Read the selected firmware from Eeprom and write it to flash memory for the next boot.
        * _Programm code_ is 
-          * Read 0X01FF0. If it is 2, enter the _firmware flash mode_, otherwise _enter menu to switch the firmware_.
+          * Read 0X01FF0. If it is 2, enter the _firmware flash mode_, otherwise 
+          * Enter _Menu to switch the firmware_
           * Read the starting address of the firmware from (0x40010 + 32 * n ) (n>=1)
           * Eeads the termination address of the firmware from (0x40010 + 32 * n+4) (n>=1)
           * Write (0x40010 + 32 * n)～(0x40010 + 32 * n+4) to flash
