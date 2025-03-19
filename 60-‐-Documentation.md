@@ -10,5 +10,5 @@
 
 <br>
 
-* English version. Translated by @jon-daemon 
+* English version. Translated by _**jon-daemon**_ 
 [Custom Bootloader with Multiple Firmwares on Quansheng UV-K5 UV-K6.pdf](https://github.com/user-attachments/files/19273278/Custom.Bootloader.with.Multiple.Firmwares.on.Quansheng.UV-K5.UV-K6.pdf)
