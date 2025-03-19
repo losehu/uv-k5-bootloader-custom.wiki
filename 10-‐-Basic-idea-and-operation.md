@@ -53,19 +53,27 @@ The same as Original, but with :sparkles:_Selection of multiple firmwares_:spark
  
 ## Bootloader A (4KB)
 *  `LOSEHU_BASE_BOOT` is the base bootloader used to replace the official Quansheng bootloader.
+   * Stored in Flash. First 4KB.
    * Programmed using STLINK to replace the original bootloader.
    * Main functions:
-     * **Press MENU while powering on**: Load Bootloader B from Eeprom into RAM and execute Bootloader B in RAM.
-     * **Press PTT while powering on**: Enable firmware upgrade via the serial port.
-
+     * If `No key` is pressed, _start actual firmware_ in flash memory at address +4Kb
+     * If **Pressed `PTT` while powering on**, _Enable firmware upgrade_ via the serial port.
+       * _Programm code_ is "Read the key. If PTT is held down, 2 will be written at 0X01FF0".
+     * If **Pressed `MENU` while powering on**, no extra enabling
+     * Load Bootloader B from Eeprom into RAM.
+     * Execute Bootloader B in RAM.
 ## Bootloader B (about 12KB)
-* The bootloader file `L_BLXXX.bin` generated after running `make` in the main directory.
-* With a special online web interface [ Multi-booting](https://k5.vicicode.com/#/tool/bl) _Bootloader B_ is stored in Eeprom 
 *  `L_BLXXX.bin` performs functions such as serial port _firmware flashing_ and _firmware switching_.
-   * Stored in Eeprom.
+   * Stored in beginning of the Eeprom.
+   * Programming in Eeprom requires special _Online Web interface_ [ Multi-booting](https://k5.vicicode.com/#/tool/bl) _Bootloader B_ 
    * Main functions:  
      * Select the firmware to load via the UI.
      * Read the selected firmware from Eeprom and write it to flash memory for the next boot.
+       * _Programm code_ is 
+          * Read 0X01FF0. If it is 2, enter the _firmware flash mode_, otherwise _enter menu to switch the firmware_.
+          * Read the starting address of the firmware from (0x40010 + 32 * n ) (n>=1)
+          * Eeads the termination address of the firmware from (0x40010 + 32 * n+4) (n>=1)
+          * Write (0x40010 + 32 * n)～(0x40010 + 32 * n+4) to flash
 
 ## Configuration File Management for Each Firmware _(not implemented yet)_
 1. **Backing up individual configuration files to Eeprom for each firmware** is a good idea. _**But not yet implemented**_
