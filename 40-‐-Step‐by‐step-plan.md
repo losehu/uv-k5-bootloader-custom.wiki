@@ -113,11 +113,13 @@ In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool,
 ## Check the EEPROM status
 It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#/chirp/base)
 
+* Press `Connect` and select correct COM-port.
+
+<img width="300" src="https://github.com/user-attachments/assets/6d0eba78-d1e9-4439-9a4b-046b59856e1c" hspace="30" >
 
 * Press `Test`.
-** :sparkles:_I will insert a photo here_ :sparkles:**
 
-<img width="500" src="https://github.com/user-attachments/assets/73ee6e0e-8ba8-4ebe-9107-4d474685d737" hspace="30" >
+<img width="300" src="https://github.com/user-attachments/assets/73ee6e0e-8ba8-4ebe-9107-4d474685d737" hspace="30" >
 
 
 ## Go to Multi-boot and write the Eeprom
