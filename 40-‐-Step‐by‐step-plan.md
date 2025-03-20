@@ -157,31 +157,43 @@ Use ST-LINK interface (or J-Link）to flash the LOSEHU bootloader into the MCU-F
 
 Due to language requirements (Chinese input method), approximately 150KB is needed, so this bootloader is only suitable for UVK5 with 4Mib (512KB) EEPROM.
 
-### Solder some wires to the PCB to realise connectivity to the ST-Link
+* Download and install the [ST-Link](https://www.st.com/en/development-tools/stsw-link009.html) driver
+
+* Solder some wires to the PCB to realise connectivity to the ST-Link
 
 <img width="500" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="30" >
 
-* Download and install the [ST-Link](https://www.st.com/en/development-tools/stsw-link009.html) driver
-* Connect with the ST-Link and turn on the radio in _flashing mode_
+* No need to place battery at radio !
+* Press and hold `PTT` before next step sp radio will turn on the radio in _flashing mode_ at next step
+* Connect the ST-Link at USB port of PC
+* Radio display will _light up_ and you can release the `PTT`.
 
 <img width="500" src="https://github.com/user-attachments/assets/58cb6acd-5c9c-44f3-9442-fb1d53f0ecd7" hspace="30" >
 
 ### Flash the losehu bootloader
 
-* Download the [latest bootlader](https://github.com/losehu/uv-k5-bootloader-custom/releases).
+* Download the _latest bootlader file_ ["Source code (zip)"](https://github.com/losehu/uv-k5-bootloader-custom/releases).
+* Unzip the complete directory **bl-toolkit**
 * Run `losehu_bootloader.bat` (found in bl-toolkit folder)
 
 <img width="500" src="https://github.com/user-attachments/assets/58c01d27-7fad-4bb0-b56a-21f3f6e7528f" hspace="30" >
 
-### De-solder the wires
+<img width="500" src="https://github.com/user-attachments/assets/9acd3bbe-2d32-420c-bc08-62f20fecffcf" hspace="30" >
+
+* Disconnect ST-link 
+* De-solder the wires
+* Reassemble the radio
 
 ## Now load your Firmware Selection to the 4Mb Eeprom.
 Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
-* Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl) with the radio connected in _normal mode_.
+* Turn ON radio in _normal mode_. Because there is NO firmware in flash te radio will NOT start up.
+* Press `Connect` and select correct COM-port.
+* Wait until White LED will turn on 
+* Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl).
 * Click `Select Firmware` and open the firmwares you want to write (up to 4 files).
-* Drag each one on the first white square.
-* Click `Write to device` to write all of them.
+* Drag each one on the _**first white square**_.
+* Click `Write to device` to write all of them. _This will take some time ...._
 
 > **Note**: Due to flash size limitations, individual firmware size should not exceed 60KB.
 
