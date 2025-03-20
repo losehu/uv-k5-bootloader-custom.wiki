@@ -134,7 +134,7 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 
 <img width="500" src="https://github.com/user-attachments/assets/d5728fb4-0e6c-4f48-a7af-007bb8932267" hspace="30" >
 
-* Info" _The bottom lines mean_
+* Info: _The bottom lines mean_
 >     Bootloader writing progress: 98.4%
 >     Bootloader writing progress: 99.0%
 >     Bootloader writing progress: 99.5%
