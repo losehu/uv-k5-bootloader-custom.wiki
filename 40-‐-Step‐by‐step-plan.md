@@ -134,6 +134,8 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 
 <img width="500" src="https://github.com/user-attachments/assets/d5728fb4-0e6c-4f48-a7af-007bb8932267" hspace="30" >
 
+4. * once ready Press `Disconnect` ans _disconnect radio_.
+
 ## Replace the official bootloader
 
 Use ST-LINK interface (or J-Link）to flash the LOSEHU bootloader into the MCU-Flash (DP32G030 chip).
