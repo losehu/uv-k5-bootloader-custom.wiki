@@ -93,6 +93,8 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 
 *  _Optionally_ install the _**Chinese font library**_ if you intend to use this firmware.
 
+You find this optional function under `Set Patch`
+
 <img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="30" >
 
 ## Re-store the Calibration and Configuration
