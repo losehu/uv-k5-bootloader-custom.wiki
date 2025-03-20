@@ -87,7 +87,7 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 * Click on `Generate` to go directly to [K5Web Flasher](https://k5.vicicode.com/#/tool/flash)
   * or (optional) `Download` to flash it with the tool of your choice. 
 
-* Put the radio in _flash mode_ and click `Flash` to store the firmware in the flash memory of the radio.
+* Put the radio in _flash mode_ and click `Flash` and _select used com-port_, to store the firmware in the flash memory of the radio.
 
 <img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="30" >
 
