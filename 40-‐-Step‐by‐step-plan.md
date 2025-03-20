@@ -80,7 +80,7 @@ You must do this _before you flash the bootloader MCU_ on the radio using ST Lin
 
 With this firmware we will be able to access the 4Mb EEPROM and write the firmwares of your choice.
 
-* Go to [LOSEHU DIY](https://k5.vicicode.com/#/idea/losehu) and select the `Chinese Channel Name`. This firmware name ends with 400000000.
+* Go to [LOSEHU DIY](https://k5.vicicode.com/#/idea/losehu) and select the `Chinese Channel Name`. This firmware _name ends with **400000000**_.
 
 <img width="500" src="https://github.com/user-attachments/assets/bd615848-178d-461d-8728-430586db02ef" hspace="30" >
 
@@ -90,6 +90,8 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 * Put the radio in _flash mode_ and click `Flash` and _select used com-port_, to store the firmware in the flash memory of the radio.
 
 <img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="30" >
+
+> The radio restarts in normal mode and the Green LED in ON.
 
 *  _Optionally_ install the _**Chinese font library**_ if you intend to use this firmware.
 
@@ -101,14 +103,19 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 
 In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool, 
 1. * Power-ON the radio in _normal mode_ and Press `Connect` and. 
-1. * Press `Restore Calibration`to restore your previously saved callibration.
+1. * Press `Restore Calibration` to restore your previously saved callibration.
 1. * Optionally you can click on `Restore Config` to restore your previously saved configuration.
 
 <img width="500" src="https://github.com/user-attachments/assets/429c2881-e436-4f58-be7d-cbba377e2136" hspace="30" >
 
+4. * once ready Press `Disconnect`.
+
 ## Check the EEPROM status
 It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#/chirp/base)
 
+<img width="500" src="(https://github.com/user-attachments/assets/ce01c880-34ac-4197-bcd3-8f28a44c3eed" hspace="30" >
+
+* Press `Test`.
 ** :sparkles:_I will insert a photo here_ :sparkles:**
 
 ## Go to Multi-boot and write the Eeprom
