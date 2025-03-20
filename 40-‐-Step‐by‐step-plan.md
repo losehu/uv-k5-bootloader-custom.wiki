@@ -103,7 +103,14 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 
 In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool, 
 1. * Power-ON the radio in _normal mode_ and Press `Connect` and select correct COM-port. 
-1. * Press `Restore Calibration` to restore your previously saved callibration.
+
+> The screen may look like this **_all dots_** that normal; there's random data in your Eeprom.
+
+<img width="300" src="https://github.com/user-attachments/assets/6a2d4128-718c-447f-af95-8392034dce22" hspace="30" >
+
+> We will fix that in next steps, until we have _activated Multiboot_.
+
+2. * Press `Restore Calibration` to restore your previously saved callibration.
 1. * Optionally you can click on `Restore Config` to restore your previously saved configuration.
 
 <img width="500" src="https://github.com/user-attachments/assets/429c2881-e436-4f58-be7d-cbba377e2136" hspace="30" >
