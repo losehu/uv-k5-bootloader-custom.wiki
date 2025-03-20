@@ -189,7 +189,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 * Turn ON radio in _normal mode_. Because there is NO firmware in flash te radio will NOT start up.
 * Press `Connect` and select correct COM-port.
-* Wait until White LED will turn on 
+* Wait until White LED will turn on **??? <<< TEST this again **
 * Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl).
 * Click `Select Firmware` and open the firmwares you want to write (up to 4 files).
 * Drag each one on the _**first white square**_.
@@ -202,7 +202,8 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 ## Test flashing using Eeprom
 
-* Turn ON the radio with the `Menu` button pressed. 
+* Turn ON the radio while the `Menu` button pressed shortly or wait until 
+* you see a screen with "Boot OK - Release key"
 * You should see a _list of the installed firmwares_ in EEPROM.
 * _**Select**_ your choice with the `arrows` and use the `Menu` button to start flashing. _It takes less than 10 seconds_. 
 
