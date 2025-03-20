@@ -118,6 +118,7 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 <img width="300" src="https://github.com/user-attachments/assets/6d0eba78-d1e9-4439-9a4b-046b59856e1c" hspace="30" >
 
 * Press `Test`.
+* The result should be **EEPROM Size: 512KB (4Mbit)** (see last line).
 
 <img width="300" src="https://github.com/user-attachments/assets/73ee6e0e-8ba8-4ebe-9107-4d474685d737" hspace="30" >
 
