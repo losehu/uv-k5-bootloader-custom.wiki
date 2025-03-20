@@ -217,6 +217,6 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 > * If you have any issues with the bootloader you can restore the _official bootloader._
 >   * Run `qs_bootloader.bat` (found in bl-toolkit folder)
 
-## Reassemble the PCB in the radio and ENJOY
+## ENJOY Multiboot ;-)
 
 
