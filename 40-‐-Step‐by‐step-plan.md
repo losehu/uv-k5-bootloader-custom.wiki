@@ -126,7 +126,11 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 
 ## Go to Multi-boot and write the Eeprom
 
-With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicicode.com/#/tool/bl) tool and click `Write to device`.
+* With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicicode.com/#/tool/bl) tool 
+
+* Press `Connect` and select correct COM-port.
+
+* click `Write to device`.
 
 <img width="500" src="https://github.com/user-attachments/assets/d5728fb4-0e6c-4f48-a7af-007bb8932267" hspace="30" >
 
