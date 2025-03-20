@@ -189,7 +189,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 * Turn ON radio in _normal mode_. Because there is NO firmware in flash te radio will NOT start up.
 * Press `Connect` and select correct COM-port.
-* Wait until White LED will turn on **??? <<< TEST this again **
+* Wait until White LED will turn on **<<<<<<<<<<<<<<<<<< TEST this again >>>>>>>>>>>>>>>>>>**
 * Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl).
 * Click `Select Firmware` and open the firmwares you want to write (up to 4 files).
 * Drag each one on the _**first white square**_.
