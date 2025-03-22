@@ -21,7 +21,7 @@ It is already described in a document, but the steps will be described and expla
 > * Don't miss this step. Always keep a backup of calibration data.
 > * For all steps below, _**use Google Chrome as browser**_
 
-Use [k5prog-win](https://github.com/OneOfEleven/k5prog-win) or [K5Web](https://k5.vicicode.com/#/chirp/base) 
+Use [k5prog-win](https://github.com/OneOfEleven/k5prog-win) or [K5Web](https://k5.vicicode.com/#/tool/backup) 
 1. Turn on the radio in normal mode and connect the USB cable.
 1. Click on `Connect` and then `Backup Calibration`.
 1. `Backup Config`uration also.
