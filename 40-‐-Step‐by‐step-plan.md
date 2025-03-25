@@ -229,12 +229,12 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 * The same steps? No you can skip Steps 1,2,4,5 and 7.
 * So only perform step 3 and 8.
 
-1. Make Calibration and configuration backup.
-1. Stack 2 x M24M02RD EEPROMs.
+1. _Make Calibration and configuration backup_.
+1. _Stack 2 x M24M02RD EEPROMs._
 1. **[Load _LOSEHU_ firmware](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan#-3--load-losehu-firmware) _in Flash to be able to access the 4Mb EEPROM_**
-1. Re-store the calibration and configuration.
-1. Check the EEPROM status to be 512KB (4Mbit).
-1. Go to Multi-boot and write the EEPROM.
-1. Use ST-LINK to flash the LOSEHU bootloader.
+1. _Re-store the calibration and configuration._
+1. _Check the EEPROM status to be 512KB (4Mbit)._
+1. _Go to Multi-boot and write the EEPROM._
+1. _Use ST-LINK to flash the LOSEHU bootloader._
 1. **Now [load firmwares to the loader](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan#-8--now-load-your-firmware-selection-to-the-4mb-eeprom) and write to the device.**
 
