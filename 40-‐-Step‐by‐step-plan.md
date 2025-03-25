@@ -16,7 +16,7 @@
 
 It is already described in a document, but the steps will be described and explained here below.
 
-## Make Calibration and Configuration backup
+## -1- Make Calibration and Configuration backup
 > [!IMPORTANT]
 > * Don't miss this step. Always keep a backup of calibration data.
 > * For all steps below, _**use Google Chrome as browser**_
@@ -28,7 +28,7 @@ Use [k5prog-win](https://github.com/OneOfEleven/k5prog-win) or [K5Web](https://k
 
 <img width="500" src="https://github.com/user-attachments/assets/74773f1e-ab48-424a-9208-fbf6ac15c95e" hspace="30" >
 
-## Stack 2 x M24M02RD EEPROMs
+## -2- Stack 2 x M24M02RD EEPROMs
 
 The M24M02 is a **2-Mbit** I2C serial access EEPROM (electrically erasable programmable memory) organized as 256 K × 8 bits.
 
@@ -68,7 +68,7 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 
 <img width="500" src="https://github.com/user-attachments/assets/221824f5-fda3-4ec8-b541-1670c1893821" hspace="30" >
 
-## Load LOSEHU firmware
+## -3- Load LOSEHU firmware
 
 Before you can use [K5Web](https://k5.vicicode.com/#/chirp/base) to program the firmwares into Eeprom, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
 
@@ -117,7 +117,7 @@ In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool,
 
 4. * once ready Press `Disconnect`.
 
-## Check the EEPROM status
+## -5- Check the EEPROM status
 It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#/chirp/base)
 
 * Press `Connect` and select correct COM-port.
@@ -131,7 +131,7 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 
 * Press `Disconnect`.
 
-## Go to Multi-boot and write the Eeprom
+## -6- Go to Multi-boot and write the Eeprom
 
 * With the radio connected in _normal mode_ open [Multi-booting](https://k5.vicicode.com/#/tool/bl) tool 
 
@@ -151,7 +151,7 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 
 * once ready Press `Disconnect` and _disconnect your radio_.
 
-## Replace the official bootloader
+## -7- Replace the official bootloader
 
 Use ST-LINK interface (or J-Link）to flash the LOSEHU bootloader into the MCU-Flash (DP32G030 chip).
 
@@ -184,7 +184,7 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 * De-solder the wires
 * Reassemble the radio
 
-## Now load your Firmware Selection to the 4Mb Eeprom.
+## -8- Now load your Firmware Selection to the 4Mb Eeprom.
 Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 * Turn ON radio in _normal mode_. Because there is NO firmware in flash te radio will NOT start up.
@@ -220,4 +220,17 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 ## ENJOY Multiboot ;-)
 
+# How to reprogram the radio with _new multiboot items_ ?
+
+* The same steps, but you can skip Steps 1,2,4,5 and 7
+* So only perform step 3, 6 and 8
+
+1. Make Calibration and configuration backup.
+1. Stack 2 x M24M02RD EEPROMs.
+1. Load LOSEHU firmware.
+1. Re-store the calibration and configuration.
+1. Check the EEPROM status to be 512KB (4Mbit).
+1. Go to Multi-boot and write the EEPROM.
+1. Use ST-LINK to flash the LOSEHU bootloader.
+1. Now load firmwares to the loader and write to the device.
 
