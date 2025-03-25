@@ -231,7 +231,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 1. Make Calibration and configuration backup.
 1. Stack 2 x M24M02RD EEPROMs.
-1. Load **LOSEHU** firmware _in Flash to be able to access the 4Mb EEPROM_
+1. **Load _LOSEHU_ firmware _in Flash to be able to access the 4Mb EEPROM_**
 1. Re-store the calibration and configuration.
 1. Check the EEPROM status to be 512KB (4Mbit).
 1. Go to Multi-boot and write the EEPROM.
