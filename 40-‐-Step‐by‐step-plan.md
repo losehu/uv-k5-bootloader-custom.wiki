@@ -99,7 +99,7 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 
 <img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="30" >
 
-## Re-store the Calibration and Configuration
+## -4- Re-store the Calibration and Configuration
 
 In [Backup/Restore](https://k5.vicicode.com/#/tool/backup) tool, 
 1. * Power-ON the radio in _normal mode_ and Press `Connect` and select correct COM-port. 
