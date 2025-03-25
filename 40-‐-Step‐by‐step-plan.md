@@ -193,6 +193,8 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 * Press `Connect` and select correct COM-port.
 * Wait until White LED will turn on **<<<<<<<<<<<<<<<<<< TEST this again >>>>>>>>>>>>>>>>>>**
 * Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl).
+> [!NOTE] 
+> Select firmware in ***.packed.bin** format
 * Click `Select Firmware` and open the firmwares you want to write (up to 4 files).
 * Drag each one on the _**first white square**_.
 * Click `Write to device` to write all of them. _This will take some time ...._
