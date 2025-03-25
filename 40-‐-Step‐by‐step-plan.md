@@ -153,6 +153,8 @@ It must be 512KB (4Mbit). Use [K5Web Basic Information](https://k5.vicicode.cn/#
 
 ## -7- Replace the official bootloader
 
+### Wire ST-Link interface to radio
+
 Use ST-LINK interface (or J-Link）to flash the LOSEHU bootloader into the MCU-Flash (DP32G030 chip).
 
 Due to language requirements (Chinese input method), approximately 150KB is needed, so this bootloader is only suitable for UVK5 with 4Mib (512KB) EEPROM.
