@@ -2,7 +2,7 @@
 
 <br>
 
-# These are the Basic Steps to join this feature
+# The Basic Steps to join this feature
 
 > 1. Make Calibration and configuration backup.
 > 1. Stack 2 x M24M02RD EEPROMs.
