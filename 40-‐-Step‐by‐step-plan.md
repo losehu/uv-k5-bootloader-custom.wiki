@@ -227,14 +227,14 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 # How to reprogram the radio with _new multiboot items_ ?
 
 * The same steps, but you can skip Steps 1,2,4,5 and 7
-* So only perform step 3, 6 and 8
+* So only perform step 3 and 8
 
 1. Make Calibration and configuration backup.
 1. Stack 2 x M24M02RD EEPROMs.
-1. Load LOSEHU firmware.
+1. **Load LOSEHU firmware.**
 1. Re-store the calibration and configuration.
 1. Check the EEPROM status to be 512KB (4Mbit).
 1. Go to Multi-boot and write the EEPROM.
 1. Use ST-LINK to flash the LOSEHU bootloader.
-1. Now load firmwares to the loader and write to the device.
+1. **Now load firmwares to the loader and write to the device.**
 
