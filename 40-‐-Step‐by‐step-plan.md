@@ -224,7 +224,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 ## ENJOY Multiboot ;-)
 
-# How to reprogram the radio with _new multiboot items_ ?
+# How to reprogram the radio with _new multiboot items_ 
 
 * The same steps? No you can skip Steps 1,2,4,5 and 7.
 * So only perform step 3 and 8.
