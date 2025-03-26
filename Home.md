@@ -70,4 +70,4 @@ Sometimes things cannot be better, or it is not yet clear how things can be done
 
 _**We ENJOY and SHARE this hobby**_ 
 
-Greetings _**Losehu**_ and _**Erik**_
+Greetings _**Losehu**_ and _**ErikS**_
