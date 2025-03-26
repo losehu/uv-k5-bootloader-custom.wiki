@@ -12,10 +12,10 @@ Customize the radio so that a :sparkles:_Selection of multiple firmwares_:sparkl
 * Built-in 16K bytes of RAM as _data storage_ area 
 * External 64K bytes Eeprom for _Configuration and Configuration storage_ area
 
-## challenge: 'Flash' size cannot be expanded
+## Challenge: 'Flash' size cannot be expanded
 The radio has a limited internal memory (64K) of 4K is which is occupied for the bootloader, so 60K is available to store the radio working program (firmware). This size of the 'flash' cannot be increased because the 'flash' is intern to the processor.
 
-## the solution: 'Trick'
+## The solution: 'Trick'
 Booting the radio from Eeprom is not possible, but reading/writing data from it is possible.
 We achieve this in several steps.
 1. To fill the library, a "Special firmware" is needed that can "address 4Mb" instead of 64Kb.
