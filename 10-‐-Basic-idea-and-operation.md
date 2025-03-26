@@ -13,7 +13,6 @@ Customize the radio so that a :sparkles:_Selection of multiple firmwares_:sparkl
 * External 64K bytes Eeprom for _Configuration and Configuration storage_ area
 
 ## challenge: 'Flash' size cannot be expanded
-## challenge: 'Flash' boundary condition
 The radio has a limited internal memory (64K) of 4K is which is occupied for the bootloader, so 60K is available to store the radio working program (firmware). This size of the 'flash' cannot be increased because the 'flash' is intern to the processor.
 
 ## the solution: 'Trick'
