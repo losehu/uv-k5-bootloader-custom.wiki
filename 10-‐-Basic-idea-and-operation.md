@@ -1,10 +1,18 @@
 [<img align="right" width="235" src="https://github.com/user-attachments/assets/ad194370-ccc3-45c7-949e-5bdf297b6ddb">](https://github.com/losehu/uv-k5-bootloader-custom/wik)
 <br>
+
 # Basic idea
 Customize the radio so that a :sparkles:_Selection of multiple firmwares_:sparkles: is possible.
 
 ## Working memories of the radio
 
+<img align="right" width="400" src="https://github.com/user-attachments/assets/e2e35a90-9a4d-4ae7-a490-f879db694a48" hspace="50" >
+
+* Built-in 64K bytes FLASH memory for _program storage_ area 
+* Built-in 16K bytes of RAM as _data storage_ area 
+* External 64K bytes Eeprom for _Configuration and Configuration storage_ area
+
+## challenge: 'Flash' size cannot be expanded
 ## challenge: 'Flash' boundary condition
 The radio has a limited internal memory (64K) of 4K is which is occupied for the bootloader, so 60K is available to store the radio working program (firmware). This size of the 'flash' cannot be increased because the 'flash' is intern to the processor.
 
