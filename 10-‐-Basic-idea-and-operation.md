@@ -3,7 +3,7 @@
 # Basic idea
 Customize the radio so that a :sparkles:_Selection of multiple firmwares_:sparkles: is possible.
 
-## challenge: Flash boundary condition
+## challenge: 'Flash' boundary condition
 The radio has a limited internal memory (60Kb) to store the working program (firmware is stored in flash memory of the processor). This flash-size cannot be increased.
 
 ## the solution: 'Trick'
