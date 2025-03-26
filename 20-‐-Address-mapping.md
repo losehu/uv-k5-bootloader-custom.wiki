@@ -4,8 +4,8 @@
 
 # CPU boots from Flash 
 Flash size 64Kb and is internal the CPU
-* Bootloader- First 4Kb
-* Firmware - Max. size 60Kb.
+* Bootloader- first 4Kb
+* Firmware - max. size 60Kb.
 
 # Eeprom (external) Original (64Kb)
 
