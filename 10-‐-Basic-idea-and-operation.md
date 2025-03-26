@@ -6,8 +6,6 @@ Customize the radio so that a :sparkles:_Selection of multiple firmwares_:sparkl
 
 ## Working memories of the radio
 
-<img align="right" width="400" src="https://github.com/user-attachments/assets/e2e35a90-9a4d-4ae7-a490-f879db694a48" hspace="50" >
-
 * Built-in 64K bytes FLASH memory for _program storage_ area 
 * Built-in 16K bytes of RAM as _data storage_ area 
 * External 64K bytes Eeprom for _Configuration and Configuration storage_ area
