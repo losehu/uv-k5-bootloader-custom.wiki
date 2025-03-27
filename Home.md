@@ -52,6 +52,7 @@ The Wiki is written in _English_ language and can be translated into other langu
 * [POLSKIE TŁUMACZENIE / Polish translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
 * [Traduzione italiana / Italian translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=it&_x_tr_hl=it&_x_tr_pto=wapp)
 * [Traduction française / French translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp)
+* [Deutsche Übersetzung / German translation](https://github-com.translate.goog//losehu/uv-k5-bootloader-custom/wiki?_x_tr_sl=en&_x_tr_tl=DE&_x_tr_hl=DE&_x_tr_pto=wapp)
 
 # Disclaimer
 
