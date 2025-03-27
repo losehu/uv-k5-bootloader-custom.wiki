@@ -68,6 +68,12 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 
 <img width="500" src="https://github.com/user-attachments/assets/221824f5-fda3-4ec8-b541-1670c1893821" hspace="30" >
 
+<br> 
+
+You can also use an 2*2M Expansion board and solder that in place of the original eeprom and add both 2Mb eeproms on top.
+
+<img width="300" src="https://github.com/user-attachments/assets/3a9ed8d7-fd3a-4009-b1d2-231b6d99ece9" hspace="30" >
+
 ## -3- Load LOSEHU firmware
 
 Before you can use [K5Web](https://k5.vicicode.com/#/chirp/base) to program the firmwares into Eeprom, you need to be on _**a firmware that can “see” the 4Mbit of EEPROM**_.
