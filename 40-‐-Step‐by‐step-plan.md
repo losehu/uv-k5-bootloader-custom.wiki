@@ -70,7 +70,9 @@ If there is not an extra location to solder the 2nd chip, you need to solder jum
 
 <br> 
 
-You can also use an 2*2M Expansion board and solder that in place of the original eeprom and add both 2Mb eeproms on top.
+<br> 
+
+* You can also use an 2*2M Expansion board and solder that in place of the original eeprom and add both 2Mb eeproms on top.
 
 <img width="300" src="https://github.com/user-attachments/assets/3a9ed8d7-fd3a-4009-b1d2-231b6d99ece9" hspace="30" >
 
