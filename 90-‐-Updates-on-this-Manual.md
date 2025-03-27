@@ -21,7 +21,7 @@ _Let us wait and see what kind of questions arrise_.
 
 # Improvement proposals
 
-If you have an idea to improve the Wiki, [create an Issue with label [Documentation]](https://github.com/losehu/uv-k5-bootloader-custom/issues).
+If you have an idea to improve the Wiki, [create an Issue with label [Documentation]](https://github.com/losehu/uv-k5-bootloader-custom/issues) in title .
 
 <br> 
 
