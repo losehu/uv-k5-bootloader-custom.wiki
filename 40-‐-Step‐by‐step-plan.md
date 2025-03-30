@@ -213,7 +213,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 <img width="800" src="https://github.com/user-attachments/assets/f4185161-af26-436b-84e2-a79c9bf5fb6c" hspace="30" >
 
 * Check logging for ! like this line
-> Firmware-file ** 固件文件检测到写入错误！！！ **
+> Firmware-file 固件文件检测到写入错误！！！
 > 
 > It means firmware-file **detected a write error!!!**
 
