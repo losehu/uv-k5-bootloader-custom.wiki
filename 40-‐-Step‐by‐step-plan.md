@@ -88,18 +88,20 @@ You must do this _before you flash the bootloader MCU_ on the radio using ST Lin
 
 With this firmware we will be able to access the 4Mb EEPROM and write the firmwares of your choice.
 
-* Go to [LOSEHU DIY](https://k5.vicicode.com/#/idea/losehu) and select the `Chinese Channel Name`. This firmware _name ends with **400000000**_.
+* Go to [LOSEHU DIY](https://k5.vicicode.com/#/idea/losehu) and select the `Chinese Channel Name`. 
 
 <img width="500" src="https://github.com/user-attachments/assets/bd615848-178d-461d-8728-430586db02ef" hspace="30" >
 
-* Click on `Generate` to go directly to _K5Web Flasher_
+* Click on `Generate` to go directly to _K5Web Flasher_. This firmware _name ends with **400000000**_.
   * or (optional) `Download` to flash it with the tool of your choice. 
 
-* Put the radio in _flash mode_ and click `Flash` and _select used com-port_, to store the firmware in the flash memory of the radio.
+* Put the radio in _flash mode_ (_White LED_ must be **ON**)
+
+* Click `Flash` and _select used com-port_, to store the firmware in the flash memory of the radio.
 
 <img width="500" src="https://github.com/user-attachments/assets/0f1f9fab-8cb9-40c8-9ba7-14f0fc999fe5" hspace="30" >
 
-> The radio restarts in normal mode and the Green LED in ON.
+> The radio restarts in normal mode. On the display there might be blocks in stead of readable text. _No worry._ ;-)
 
 *  _Optionally_ install the _**Chinese font library**_ if you intend to use this firmware.
 
