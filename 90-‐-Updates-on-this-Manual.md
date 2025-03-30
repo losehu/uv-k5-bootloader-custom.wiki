@@ -13,7 +13,7 @@ On this page you can see how up to date the wiki is.
 The Wiki is _**under construction**_
 
   * Is [20 ‐ Address mapping](https://github.com/losehu/uv-k5-bootloader-custom/wiki/20-%E2%80%90-Address-mapping) useful, or can this information be discarded?
-  * Is [30 ‐ Usefull links](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan) useful, or can this information be discarded?
+  * Is [30 ‐ Usefull links](https://github.com/losehu/uv-k5-bootloader-custom/wiki/30-%E2%80%90-Usefull-links) useful, or can this information be discarded?
 
 _Let us wait and see what kind of questions arrise_.
 
