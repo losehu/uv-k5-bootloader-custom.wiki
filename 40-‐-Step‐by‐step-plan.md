@@ -197,7 +197,7 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 ## -8- Now load your Firmware Selection to the 4Mb Eeprom.
 Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
-* Turn ON radio in _normal mode_. Because there is NO firmware in flash te radio will NOT start up.
+* Turn ON radio in _normal mode_. 
 * Press `Connect` and select correct COM-port.
 * Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl).
 > [!NOTE] 
