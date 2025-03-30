@@ -103,9 +103,9 @@ With this firmware we will be able to access the 4Mb EEPROM and write the firmwa
 
 > The radio restarts in normal mode. On the display there might be blocks in stead of readable text. _No worry._ ;-)
 
-*  _Optionally_ install the _**Chinese font library**_ if you intend to use this firmware.
+*  _Optionally_ install the _**Chinese font library**_, if you intend to use this firmware.
 
-> You find this optional function under [Set Patch](https://k5.vicicode.com/#/tool/chi). This installation takes some time. Progress is shown on PC-screen.
+> You find this _optional_ function under [Set Patch](https://k5.vicicode.com/#/tool/chi). This installation takes some time. Progress is shown on PC-screen.
 
 <img width="500" src="https://github.com/user-attachments/assets/40729860-541a-4acc-8d28-f2be8bbfea98" hspace="30" >
 
