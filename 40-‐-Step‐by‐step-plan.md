@@ -197,9 +197,9 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 ## -8- Now load your Firmware Selection to the 4Mb Eeprom.
 Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
-* Turn ON radio in _normal mode_. 
-* Press `Connect` and select correct COM-port.
+* Turn ON radio in _normal mode_ and connect programming cable.
 * Use [Multi-booting tool](https://k5.vicicode.com/#/tool/bl).
+* Press `Connect` and select correct COM-port.
 > [!NOTE] 
 > Select firmware in ***.packed.bin** format
 * Click `Select Firmware` and open the firmwares you want to write (up to 4 files).
