@@ -249,5 +249,5 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 1. _Check the EEPROM status to be 512KB (4Mbit)._
 1. _Go to Multi-boot and write the EEPROM._
 1. _Use ST-LINK to flash the LOSEHU bootloader._
-1. **Now [load firmwares to the loader](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan#-8--now-load-your-firmware-selection-to-the-4mb-eeprom) and _write to the device_.**
+1. **Now [load firmwares to the loader](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan#-8--now-load-your-firmware-selection-to-the-4mb-eeprom)** and **_write to the device_.**
 
