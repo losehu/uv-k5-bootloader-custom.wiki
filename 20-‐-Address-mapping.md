@@ -3,7 +3,7 @@
 <br>
 
 # CPU boots from Flash 
-Flash size 64Kb and is internal the CPU and contains ..
+Flash size 64Kb and is internal the CPU and contains ...
 * Bootloader- first 4Kb
 * Firmware - max. size 60Kb.
 
