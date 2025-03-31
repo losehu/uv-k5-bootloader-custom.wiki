@@ -14,7 +14,10 @@ _Feel free to read along_
 <br>
 
 
-Bootloader costs an _investment of less than 10 euros_ (2 eeproms and ST-linkV2 interface), some de-soldering and programming your radio via a dedicated web-interface. 
+Bootloader project requires: 
+* **Two Eeproms** and an **ST-linkV2** interface, 
+* Some **_SMD (de-)soldering Skills_** and
+* **Programming your radio** via a **_dedicated designed Online web interface_**.
 
 <br>
 
