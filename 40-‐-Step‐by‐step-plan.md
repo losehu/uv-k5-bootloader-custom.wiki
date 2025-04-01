@@ -227,7 +227,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 * _**Select**_ your choice with the `arrows` and use the `Menu` button to start flashing. _It takes less than 10 seconds_. 
 
-<img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="30" >
+<img width="450" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="30" >
 
 <br>
 
