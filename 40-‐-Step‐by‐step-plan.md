@@ -240,7 +240,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 # ENJOY Multiboot ;-)
 * When the (multiboot-)loader is finished, it automatically starts in flash the (selected and) loaded firmware.
-* Switching to another firmware is now so easy... approx 15 seconds.
+* [Switching to another firmware](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan#test-flashing-using-eeprom) is now so easy... approx 15 seconds.
 
 # How to reprogram the radio with _new multiboot items_ 
 
