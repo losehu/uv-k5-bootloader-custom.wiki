@@ -220,8 +220,11 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 ## Test flashing using Eeprom
 
 * Turn ON the radio while the `Menu` button pressed shortly or wait until 
-* you see a screen with "Boot OK - Release key"
-* You should see a _list of the installed firmwares_ in EEPROM.
+* you see a screen with "**Boot OK - Release key**". After that ...
+* You should see a _list of the installed firmwares_ in EEPROM. Like this screen ...
+
+<img width="400" src="https://github.com/user-attachments/assets/66604a86-f4fb-48e8-ad14-14f39334fb94" hspace="30" >
+
 * _**Select**_ your choice with the `arrows` and use the `Menu` button to start flashing. _It takes less than 10 seconds_. 
 
 <img width="500" src="https://github.com/user-attachments/assets/6e24267d-cfca-413a-a766-915562af0ed9" hspace="30" >
@@ -235,7 +238,9 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 > * If you have any issues with the bootloader you can restore the _official bootloader._
 >   * Run `qs_bootloader.bat` (found in bl-toolkit folder)
 
-## ENJOY Multiboot ;-)
+# ENJOY Multiboot ;-)
+* When the (multiboot-)loader is finished, it automatically starts in flash the (selected and) loaded firmware.
+* Switching to another firmware is now so easy... approx 15 seconds.
 
 # How to reprogram the radio with _new multiboot items_ 
 
