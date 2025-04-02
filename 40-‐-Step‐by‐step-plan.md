@@ -177,11 +177,11 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 
 <img width="500" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="30" >
 
-* No need to place battery at radio !
-
+* No need to place battery at radio!
+* Connect the ST-Link at USB port of PC.
 * Press and **hold** `PTT` before you turn `on the radio` in _flashing mode_
 * Radio display will _light up_, wait a few seconds and White LED will light up and you can release the `PTT`.
-* Connect the ST-Link at USB port of PC
+
 
 <img width="500" src="https://github.com/user-attachments/assets/58cb6acd-5c9c-44f3-9442-fb1d53f0ecd7" hspace="30" >
 
