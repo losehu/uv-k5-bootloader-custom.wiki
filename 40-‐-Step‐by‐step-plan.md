@@ -214,8 +214,13 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 
 * Check logging for ! like this line
 > Firmware-file 固件文件检测到写入错误！！！
-> 
+>
 > It means firmware-file **detected a write error!!!**
+>
+> If you get the _screen below_ you forgot to press `Write to device` and there are NO _selectable Firmwares in the Eeprom_
+<img width="300" src="https://github.com/user-attachments/assets/f15f5121-cc24-45f4-b733-111ab9d7763e" hspace="30" >
+
+* `Turn OFF` the radio and start over [here (this chapter)](https://github.com/losehu/uv-k5-bootloader-custom/wiki/40-%E2%80%90-Step%E2%80%90by%E2%80%90step-plan#-8--now-load-your-firmware-selection-to-the-4mb-eeprom).
 
 ## Test flashing using Eeprom
 
