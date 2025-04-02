@@ -204,7 +204,7 @@ Now we have _Losehu firmware flashed_ and are able to address the 4Mb.
 * Press `Connect` and select correct COM-port.
 > [!NOTE] 
 > Select firmware in ***.packed.bin** format
-* Click `Select Firmware` and open the firmwares you want to write (up to 4 files).
+* Click `Select Firmware` and `Open` the firmwares you want to write (up to 4 files).
 * Drag each one on the _**first white square**_.
 * Click `Write to device` to write all of them. _This will take some time .... approx 6 minutes per firmware_
 
