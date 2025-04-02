@@ -88,7 +88,9 @@ You must do this _before you flash the bootloader MCU_ on the radio using ST Lin
 
 With this firmware we will be able to access the 4Mb EEPROM and write the firmwares of your choice.
 
-* Go to [LOSEHU DIY](https://k5.vicicode.com/#/idea/losehu) and select the `Chinese Channel Name`. 
+* Go to [LOSEHU DIY](https://k5.vicicode.com/#/idea/losehu) 
+* Press `Connect` and select correct COM-port.
+* Select the `Chinese Channel Name`. 
 
 <img width="500" src="https://github.com/user-attachments/assets/bd615848-178d-461d-8728-430586db02ef" hspace="30" >
 
@@ -176,9 +178,10 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 <img width="500" src="https://github.com/user-attachments/assets/7e42c24a-b1c9-47b5-a92e-ae0de669ecba" hspace="30" >
 
 * No need to place battery at radio !
-* Press and hold `PTT` before next step sp radio will turn on the radio in _flashing mode_ at next step
+
+* Press and **hold** `PTT` before you turn `on the radio` in _flashing mode_
+* Radio display will _light up_, wait a few seconds and White LED will light up and you can release the `PTT`.
 * Connect the ST-Link at USB port of PC
-* Radio display will _light up_ and you can release the `PTT`.
 
 <img width="500" src="https://github.com/user-attachments/assets/58cb6acd-5c9c-44f3-9442-fb1d53f0ecd7" hspace="30" >
 
@@ -186,9 +189,7 @@ Due to language requirements (Chinese input method), approximately 150KB is need
 
 * Download the _latest bootlader file_ ["Source code (zip)"](https://github.com/losehu/uv-k5-bootloader-custom/releases).
 * Unzip the complete directory **bl-toolkit**
-* Run `losehu_bootloader.bat` (found in bl-toolkit folder)
-
-<img width="500" src="https://github.com/user-attachments/assets/58c01d27-7fad-4bb0-b56a-21f3f6e7528f" hspace="30" >
+* Run `losehu_bootloader.bat` (found in bl-toolkit folder). _It only takes 6 seconds._
 
 <img width="500" src="https://github.com/user-attachments/assets/9acd3bbe-2d32-420c-bc08-62f20fecffcf" hspace="30" >
 
