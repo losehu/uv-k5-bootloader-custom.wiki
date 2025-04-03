@@ -81,7 +81,7 @@ The same as Original, but with :sparkles:_Selection of multiple firmwares_:spark
           * Read 0X01FF0. If it is 2, enter the _firmware flash mode_, otherwise 
           * Enter _Menu to switch the firmware_
           * Read the starting address of the firmware from (0x40010 + 32 * n ) (n>=1)
-          * Eeads the termination address of the firmware from (0x40010 + 32 * n+4) (n>=1)
+          * Reads the termination address of the firmware from (0x40010 + 32 * n+4) (n>=1)
           * Write (0x40010 + 32 * n)～(0x40010 + 32 * n+4) to flash
 
 ## Configuration File Management for Each Firmware _(not implemented yet)_
